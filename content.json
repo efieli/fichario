@@ -1,6 +1,6 @@
 {
   "site": {
-    "title": "Fichário",
+    "title": "ksdksjkd",
     "logo": {
       "src": "",
       "height": 36
@@ -10,7 +10,7 @@
     "footer": "escrita humana",
     "aboutLabel": "Sobre",
     "colors": {
-      "bg": "#e9e6df",
+      "bg": "#efeae0",
       "ink": "#21160c",
       "muted": "#4a331d",
       "accent": "#ffe92e",
@@ -19,24 +19,28 @@
       "paper": "#f8f6f2"
     },
     "fonts": {
-      "logo": "Bebas Neue",
+      "logo": "Young Serif",
       "display": "Young Serif",
       "body": "EB Garamond",
       "mono": "IBM Plex Mono"
     },
     "customFonts": [],
     "look": {
-      "skin": "kraft",
-      "bg": "quadriculado",
+      "skin": "natural",
+      "bg": "algodao",
       "bgSrc": "",
       "bgSize": 640,
       "relief": "suave",
       "edge": "",
       "head": {
-        "type": "costura",
+        "type": "linha",
         "tex": "cor",
-        "color": "#3a7e5e"
-      }
+        "color": "#d8201c",
+        "height": 62
+      },
+      "titleFx": "nenhum",
+      "sheet": "pautado",
+      "rough": ""
     },
     "dials": [
       {
@@ -229,7 +233,9 @@
         "cel": true,
         "v": 2
       }
-    ]
+    ],
+    "semSobre": true,
+    "semTopo": true
   },
   "about": {
     "title": "Um arquivo aberto, para mexer com as mãos.",
@@ -258,7 +264,7 @@
         {
           "id": "identidade",
           "name": "Identidade",
-          "color": "#1f4bdc",
+          "color": "#1d3f73",
           "photo": "assets/demo/retrato.svg",
           "photoCaption": "Identidade",
           "photoSource": "",
@@ -401,16 +407,17 @@
                 }
               }
             ]
-          }
+          },
+          "sheet": "preto"
         },
         {
           "id": "cartazes",
           "name": "Cartazes",
-          "color": "#d8201c",
+          "color": "#e2583e",
           "photo": "",
           "photoCaption": "Cartazes",
           "photoSource": "",
-          "body": "Aqui entra o texto principal da pasta. Ele aparece na folha do fichário, com a primeira letra em destaque, e pode ser trocado direto na página ou no painel do editor.\n\nCada parágrafo é separado por uma linha em branco. As imagens e os bilhetes podem ser arrastados por quem visita o site.\n\nUse este espaço para contar a história do assunto: de onde veio, por que importa e o que a pessoa vai encontrar entre as imagens espalhadas mais abaixo.",
+          "body": "Cada parágrafo é separado por uma linha em branco. As imagens e os bilhetes podem ser arrastados por quem visita o site.\n\nUse este espaço para contar a história do assunto: de onde veio, por que importa e o que a pessoa vai encontrar entre as imagens espalhadas mais abaixo.\n\nAqui entra o texto principal da pasta. Ele aparece na folha do fichário, com a primeira letra em destaque, e pode ser trocado direto na página ou no painel do editor.\n\n",
           "facts": [
             {
               "label": "Início:",
@@ -422,41 +429,6 @@
             }
           ],
           "items": [
-            {
-              "id": "d9",
-              "type": "image",
-              "src": "",
-              "x": 15.1,
-              "y": 73.4,
-              "w": 52,
-              "rot": 1.5,
-              "frame": "black",
-              "caption": "Título da imagem",
-              "source": "Fonte ou crédito"
-            },
-            {
-              "id": "d10",
-              "type": "note",
-              "title": "Título do bilhete",
-              "text": "Texto curto sobre a imagem que está ao lado.",
-              "color": "#ffe27a",
-              "x": 0,
-              "y": 63,
-              "w": 34,
-              "rot": -1
-            },
-            {
-              "id": "d11",
-              "type": "image",
-              "src": "assets/demo/formas.svg",
-              "x": 65.3,
-              "y": 70,
-              "w": 30,
-              "rot": 5,
-              "frame": "white",
-              "caption": "Título da imagem",
-              "source": "Fonte ou crédito"
-            },
             {
               "id": "d12",
               "type": "note",
@@ -493,6 +465,26 @@
               "y": 154,
               "w": 32,
               "rot": 0
+            },
+            {
+              "id": "ov9b47b",
+              "rot": -2.1,
+              "type": "piece",
+              "piece": "clipe-latao",
+              "text": "",
+              "w": 7,
+              "x": 11.1,
+              "y": -3.8
+            },
+            {
+              "id": "wun4bol",
+              "rot": 2.1,
+              "type": "piece",
+              "piece": "ilhos",
+              "text": "",
+              "w": 7,
+              "x": 48.3,
+              "y": 50
             }
           ],
           "rich": {
@@ -515,11 +507,6 @@
           },
           "blocks": [
             {
-              "id": "vv00qlo",
-              "t": "p",
-              "text": "Aqui entra o texto principal da pasta. Ele aparece na folha do fichário, com a primeira letra em destaque, e pode ser trocado direto na página ou no painel do editor."
-            },
-            {
               "id": "d6u60i0",
               "t": "p",
               "text": "Cada parágrafo é separado por uma linha em branco. As imagens e os bilhetes podem ser arrastados por quem visita o site."
@@ -528,8 +515,156 @@
               "id": "nwluusx",
               "t": "p",
               "text": "Use este espaço para contar a história do assunto: de onde veio, por que importa e o que a pessoa vai encontrar entre as imagens espalhadas mais abaixo."
+            },
+            {
+              "id": "vv00qlo",
+              "t": "p",
+              "text": "Aqui entra o texto principal da pasta. Ele aparece na folha do fichário, com a primeira letra em destaque, e pode ser trocado direto na página ou no painel do editor."
+            },
+            {
+              "id": "rdj7ryi",
+              "t": "p",
+              "text": ""
             }
-          ]
+          ],
+          "capitular": false,
+          "recuo": 0
+        },
+        {
+          "id": "8m7afvj",
+          "name": "Nova pasta",
+          "color": "#2f8f83",
+          "photo": "",
+          "body": "Escreva aqui o texto principal desta pasta.",
+          "items": [],
+          "rich": {
+            "name": [
+              {
+                "t": "Nova pasta",
+                "st": {
+                  "size": 0.44,
+                  "caps": "low",
+                  "gap": -5
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "ommtfok",
+          "name": "Nova pasta",
+          "color": "#f0b429",
+          "photo": "",
+          "body": "Escreva aqui o texto principal desta pasta.\n\n\n\nksdjjksdjs\n\n\n\nefesaf\neweweweew\nwewewew\newewwrkajrieohtwejht ekfjkfj klfk \n\neksajrajfa\n\nfds\n\nf\n\nsdfd\n\nfsdfs\n\nfd",
+          "items": [],
+          "rich": {
+            "name": [
+              {
+                "t": "Nova pasta",
+                "st": {
+                  "size": 0.44,
+                  "caps": "low",
+                  "gap": -5
+                }
+              }
+            ]
+          },
+          "semLado": {
+            "l": 41
+          },
+          "cols": {
+            "l": 11.8,
+            "r": 12.4
+          },
+          "blocks": [
+            {
+              "id": "2i7q7jq",
+              "t": "p",
+              "text": "Escreva aqui o texto principal desta pasta."
+            },
+            {
+              "id": "vuv9vhp",
+              "t": "p",
+              "text": ""
+            },
+            {
+              "id": "oni0sbn",
+              "t": "h2",
+              "text": "ksdjjksdjs",
+              "rich": {
+                "text": [
+                  {
+                    "t": "ksdjjksdjs",
+                    "st": {
+                      "size": 2
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "id": "voi5dq7",
+              "t": "p",
+              "text": ""
+            },
+            {
+              "id": "htu83hr",
+              "t": "p",
+              "text": "efesaf\neweweweew\nwewewew\newewwrkajrieohtwejht ekfjkfj klfk "
+            },
+            {
+              "id": "blq4w4j",
+              "t": "p",
+              "text": "eksajrajfa"
+            },
+            {
+              "id": "nk5fhkt",
+              "t": "p",
+              "text": "fds"
+            },
+            {
+              "id": "vo8jrt2",
+              "t": "p",
+              "text": "f"
+            },
+            {
+              "id": "caa6ea8",
+              "t": "p",
+              "text": "sdfd"
+            },
+            {
+              "id": "872macl",
+              "t": "p",
+              "text": "fsdfs"
+            },
+            {
+              "id": "8lqa179",
+              "t": "p",
+              "text": "fd"
+            }
+          ],
+          "titleFont": "Antonio",
+          "sheet": "pautado"
+        },
+        {
+          "id": "66ppa5u",
+          "name": "Nova pasta",
+          "color": "#4a5568",
+          "photo": "",
+          "body": "Escreva aqui o texto principal desta pasta.",
+          "items": [],
+          "rich": {
+            "name": [
+              {
+                "t": "Nova pasta",
+                "st": {
+                  "size": 0.44,
+                  "caps": "low",
+                  "gap": -5
+                }
+              }
+            ]
+          }
         }
       ]
     },
@@ -541,7 +676,7 @@
         {
           "id": "arquitetura",
           "name": "Arquitetura",
-          "color": "#0f7b68",
+          "color": "#b23a48",
           "photo": "assets/demo/escada.svg",
           "photoCaption": "Arquitetura",
           "photoSource": "",
@@ -641,7 +776,7 @@
         {
           "id": "fotografia",
           "name": "Fotografia",
-          "color": "#4a5568",
+          "color": "#1d3f73",
           "photo": "",
           "photoCaption": "Fotografia",
           "photoSource": "",
@@ -787,7 +922,7 @@
         {
           "id": "ilustracao",
           "name": "Ilustração",
-          "color": "#ffe92e",
+          "color": "#e2583e",
           "photo": "",
           "photoCaption": "Ilustração",
           "photoSource": "",
@@ -995,7 +1130,7 @@
         {
           "id": "filme",
           "name": "Filme",
-          "color": "#050505",
+          "color": "#f0b429",
           "photo": "assets/demo/formas.svg",
           "photoCaption": "Filme",
           "photoSource": "",
@@ -1088,7 +1223,7 @@
         {
           "id": "b3knr2b",
           "name": "Nova pasta",
-          "color": "#5a1d73",
+          "color": "#2f8f83",
           "photo": "",
           "body": "Escreva aqui o texto principal desta pasta.",
           "facts": [],
@@ -1116,7 +1251,7 @@
         {
           "id": "cadernos",
           "name": "Cadernos",
-          "color": "#d8201c",
+          "color": "#4a5568",
           "photo": "assets/demo/escada.svg",
           "photoCaption": "Cadernos",
           "photoSource": "",
@@ -1244,7 +1379,7 @@
         {
           "id": "colecao",
           "name": "Coleção",
-          "color": "#1f4bdc",
+          "color": "#b23a48",
           "photo": "assets/demo/torre.svg",
           "photoCaption": "Coleção",
           "photoSource": "",
