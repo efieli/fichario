@@ -1,0 +1,1352 @@
+{
+  "site": {
+    "title": "Fichário",
+    "logo": {
+      "src": "",
+      "height": 36
+    },
+    "heroTitle": "stêphanie huber",
+    "heroText": "Escritora.",
+    "footer": "escrita humana",
+    "aboutLabel": "Sobre",
+    "colors": {
+      "bg": "#e9e6df",
+      "ink": "#21160c",
+      "muted": "#4a331d",
+      "accent": "#ffe92e",
+      "close": "#ff1a10",
+      "caption": "#1f4bdc",
+      "paper": "#f8f6f2"
+    },
+    "fonts": {
+      "logo": "Bebas Neue",
+      "display": "Young Serif",
+      "body": "EB Garamond",
+      "mono": "IBM Plex Mono"
+    },
+    "customFonts": [],
+    "look": {
+      "skin": "kraft",
+      "bg": "quadriculado",
+      "bgSrc": "",
+      "bgSize": 640,
+      "relief": "suave",
+      "edge": "",
+      "head": {
+        "type": "costura",
+        "tex": "cor",
+        "color": "#3a7e5e"
+      }
+    },
+    "dials": [
+      {
+        "id": "injakn0",
+        "icon": "agulha"
+      },
+      {
+        "id": "27mg8oz",
+        "icon": "roda"
+      },
+      {
+        "id": "ov3sz7z",
+        "icon": "seta"
+      },
+      {
+        "id": "gm2xnnc",
+        "icon": "alvo"
+      },
+      {
+        "id": "ofwaao5",
+        "icon": "ponteiro"
+      },
+      {
+        "id": "bw8bdqt",
+        "icon": "bussola"
+      },
+      {
+        "id": "91sazaa",
+        "icon": "casa"
+      }
+    ],
+    "dialsLook": {
+      "size": 100,
+      "gap": 100,
+      "color": ""
+    },
+    "rich": {
+      "heroText": [
+        {
+          "t": "Escritora.",
+          "st": {
+            "size": 1.2
+          }
+        }
+      ],
+      "heroTitle": [
+        {
+          "t": "s",
+          "st": {
+            "size": 0.71,
+            "b": false,
+            "caps": "no",
+            "gap": -10,
+            "par": 3
+          }
+        },
+        {
+          "t": "t",
+          "st": {
+            "size": 0.71,
+            "b": false,
+            "caps": "no",
+            "gap": -10,
+            "par": 1
+          }
+        },
+        {
+          "t": "ê",
+          "st": {
+            "size": 0.71,
+            "b": false,
+            "caps": "no",
+            "gap": -10,
+            "par": 3
+          }
+        },
+        {
+          "t": "ph",
+          "st": {
+            "size": 0.71,
+            "b": false,
+            "caps": "no",
+            "gap": -10,
+            "par": 2
+          }
+        },
+        {
+          "t": "an",
+          "st": {
+            "size": 0.71,
+            "b": false,
+            "caps": "no",
+            "gap": -10,
+            "par": 1
+          }
+        },
+        {
+          "t": "i",
+          "st": {
+            "size": 0.71,
+            "b": false,
+            "caps": "no",
+            "gap": -10,
+            "par": 3
+          }
+        },
+        {
+          "t": "e h",
+          "st": {
+            "size": 0.71,
+            "b": false,
+            "caps": "no",
+            "gap": -10
+          }
+        },
+        {
+          "t": "u",
+          "st": {
+            "size": 0.71,
+            "b": false,
+            "caps": "no",
+            "gap": -10,
+            "par": 2
+          }
+        },
+        {
+          "t": "b",
+          "st": {
+            "size": 0.71,
+            "b": false,
+            "caps": "no",
+            "gap": -10,
+            "par": 8
+          }
+        },
+        {
+          "t": "e",
+          "st": {
+            "size": 0.71,
+            "b": false,
+            "caps": "no",
+            "gap": -10,
+            "par": 4
+          }
+        },
+        {
+          "t": "r",
+          "st": {
+            "size": 0.71,
+            "b": false,
+            "caps": "no",
+            "gap": -10
+          }
+        }
+      ]
+    },
+    "soltos": true,
+    "rodape": {
+      "type": "frase",
+      "ano": "© {ano}"
+    },
+    "frase": {
+      "type": "frase",
+      "text": "continue rolando para abrir {pasta}",
+      "volta": "arraste para cima para abrir {pasta}"
+    },
+    "avisos": [
+      {
+        "id": "aviso-pasta",
+        "type": "aviso",
+        "text": "{pasta}",
+        "sub": "{divisão}",
+        "bg": "pasta",
+        "face": "texto",
+        "link": "proxima",
+        "x": 96.9,
+        "y": 87.2,
+        "w": 15,
+        "ar": 1.22
+      },
+      {
+        "id": "aviso-proxima",
+        "type": "aviso",
+        "text": "Próxima",
+        "bg": "seta",
+        "link": "proxima",
+        "x": 97.4,
+        "y": 97,
+        "w": 13.5,
+        "cel": true,
+        "v": 2
+      }
+    ]
+  },
+  "about": {
+    "title": "Um arquivo aberto, para mexer com as mãos.",
+    "text": "Aqui entra o texto principal da pasta. Ele aparece na folha do fichário, com a primeira letra em destaque, e pode ser trocado direto na página ou no painel do editor.\n\nUse este espaço para contar a história do assunto: de onde veio, por que importa e o que a pessoa vai encontrar entre as imagens espalhadas mais abaixo.\n\nCada parágrafo é separado por uma linha em branco. As imagens e os bilhetes podem ser arrastados por quem visita o site.\n\nAqui entra o texto principal da pasta. Ele aparece na folha do fichário, com a primeira letra em destaque, e pode ser trocado direto na página ou no painel do editor.\n\nUse este espaço para contar a história do assunto: de onde veio, por que importa e o que a pessoa vai encontrar entre as imagens espalhadas mais abaixo.\n\nCada parágrafo é separado por uma linha em branco. As imagens e os bilhetes podem ser arrastados por quem visita o site.\n\nAqui entra o texto principal da pasta. Ele aparece na folha do fichário, com a primeira letra em destaque, e pode ser trocado direto na página ou no painel do editor.\n\nUse este espaço para contar a história do assunto: de onde veio, por que importa e o que a pessoa vai encontrar entre as imagens espalhadas mais abaixo.\n\nCada parágrafo é separado por uma linha em branco. As imagens e os bilhetes podem ser arrastados por quem visita o site.",
+    "images": [
+      {
+        "src": "assets/demo/fachada.svg",
+        "caption": "Legenda da primeira imagem"
+      },
+      {
+        "src": "assets/demo/arcos.svg",
+        "caption": "Legenda da segunda imagem"
+      },
+      {
+        "src": "assets/demo/formas.svg",
+        "caption": "Legenda da terceira imagem"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "name": "Projetos",
+      "description": "Descrição da primeira divisão. Ela aparece quando o mouse passa sobre a faixa.\nEdite este texto clicando nele no modo de edição.",
+      "folders": [
+        {
+          "id": "identidade",
+          "name": "Identidade",
+          "color": "#1f4bdc",
+          "photo": "assets/demo/retrato.svg",
+          "photoCaption": "Identidade",
+          "photoSource": "",
+          "body": "Aqui entra o texto principal da pasta. Ele aparece na folha do fichário, com a primeira letra em destaque, e pode ser trocado direto na página ou no painel do editor.\n\nUse este espaço para contar a história do assunto: de onde veio, por que importa e o que a pessoa vai encontrar entre as imagens espalhadas mais abaixo.\n\nCada parágrafo é separado por uma linha em branco. As imagens e os bilhetes podem ser arrastados por quem visita o site.",
+          "facts": [
+            {
+              "label": "Início:",
+              "value": "2026"
+            },
+            {
+              "label": "Local:",
+              "value": "Cidade, Estado"
+            }
+          ],
+          "items": [
+            {
+              "id": "d1",
+              "type": "image",
+              "src": "assets/demo/planta.svg",
+              "x": 40,
+              "y": 87,
+              "w": 44,
+              "rot": 2,
+              "frame": "white",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito"
+            },
+            {
+              "id": "d2",
+              "type": "image",
+              "src": "assets/demo/disco.svg",
+              "x": 12.1,
+              "y": 40.3,
+              "w": 36.2,
+              "rot": -26.6,
+              "frame": "cut",
+              "caption": "Recorte com fundo transparente",
+              "source": "Fonte ou crédito"
+            },
+            {
+              "id": "d3",
+              "type": "note",
+              "title": "Bilhete azul (2026)",
+              "text": "Um bilhete tem título, texto e cor. Arraste para ver o que está embaixo.",
+              "color": "#9ab4f5",
+              "x": 34,
+              "y": 74,
+              "w": 47,
+              "rot": 2
+            },
+            {
+              "id": "d4",
+              "type": "image",
+              "src": "assets/demo/fachada.svg",
+              "x": 48,
+              "y": 93,
+              "w": 38,
+              "rot": 2,
+              "frame": "white",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito",
+              "clip": true
+            },
+            {
+              "id": "d5",
+              "type": "image",
+              "src": "assets/demo/torre.svg",
+              "x": 6,
+              "y": 138,
+              "w": 29,
+              "rot": -4,
+              "frame": "white",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito"
+            },
+            {
+              "id": "d6",
+              "type": "image",
+              "src": "assets/demo/planta.svg",
+              "x": 39,
+              "y": 145,
+              "w": 42,
+              "rot": 1,
+              "frame": "none",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito"
+            },
+            {
+              "id": "d7",
+              "type": "note",
+              "title": "Bilhete amarelo",
+              "text": "Clique numa imagem para ampliar. O título e a fonte aparecem ao lado.",
+              "color": "#ffe27a",
+              "x": 22,
+              "y": 134,
+              "w": 44,
+              "rot": 1
+            },
+            {
+              "id": "d8",
+              "type": "image",
+              "src": "assets/demo/arcos.svg",
+              "x": 44,
+              "y": 172,
+              "w": 44,
+              "rot": 1,
+              "frame": "black",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito"
+            },
+            {
+              "id": "pc1",
+              "type": "piece",
+              "piece": "etiqueta-pilula",
+              "text": "Arquivo nº 12",
+              "x": 69.1,
+              "y": 51.2,
+              "w": 23.1,
+              "rot": -3
+            },
+            {
+              "id": "pc2",
+              "type": "piece",
+              "piece": "fita",
+              "text": "",
+              "x": 45,
+              "y": 71.5,
+              "w": 20,
+              "rot": -4
+            }
+          ],
+          "rich": {
+            "name": [
+              {
+                "t": "Identidade",
+                "st": {
+                  "size": 0.44,
+                  "caps": "low",
+                  "gap": -5
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "cartazes",
+          "name": "Cartazes",
+          "color": "#d8201c",
+          "photo": "",
+          "photoCaption": "Cartazes",
+          "photoSource": "",
+          "body": "Aqui entra o texto principal da pasta. Ele aparece na folha do fichário, com a primeira letra em destaque, e pode ser trocado direto na página ou no painel do editor.\n\nCada parágrafo é separado por uma linha em branco. As imagens e os bilhetes podem ser arrastados por quem visita o site.\n\nUse este espaço para contar a história do assunto: de onde veio, por que importa e o que a pessoa vai encontrar entre as imagens espalhadas mais abaixo.",
+          "facts": [
+            {
+              "label": "Início:",
+              "value": "2026"
+            },
+            {
+              "label": "Local:",
+              "value": "Cidade, Estado"
+            }
+          ],
+          "items": [
+            {
+              "id": "d9",
+              "type": "image",
+              "src": "",
+              "x": 15.1,
+              "y": 73.4,
+              "w": 52,
+              "rot": 1.5,
+              "frame": "black",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito"
+            },
+            {
+              "id": "d10",
+              "type": "note",
+              "title": "Título do bilhete",
+              "text": "Texto curto sobre a imagem que está ao lado.",
+              "color": "#ffe27a",
+              "x": 0,
+              "y": 63,
+              "w": 34,
+              "rot": -1
+            },
+            {
+              "id": "d11",
+              "type": "image",
+              "src": "assets/demo/formas.svg",
+              "x": 65.3,
+              "y": 70,
+              "w": 30,
+              "rot": 5,
+              "frame": "white",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito"
+            },
+            {
+              "id": "d12",
+              "type": "note",
+              "title": "Outro assunto",
+              "text": "Bilhetes podem ter a borda rasgada, como papel arrancado de um caderno.",
+              "color": "#e58fa8",
+              "x": 11.4,
+              "y": 116.5,
+              "w": 46,
+              "rot": 2,
+              "torn": true
+            },
+            {
+              "id": "d13",
+              "type": "image",
+              "src": "assets/demo/escada.svg",
+              "x": 47.3,
+              "y": 115.8,
+              "w": 30,
+              "rot": -3,
+              "frame": "black",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito",
+              "clip": true
+            },
+            {
+              "id": "d14",
+              "type": "video",
+              "title": "Vídeo ou link",
+              "text": "Coloque um endereço do YouTube",
+              "url": "",
+              "color": "#d8201c",
+              "x": 8,
+              "y": 154,
+              "w": 32,
+              "rot": 0
+            }
+          ],
+          "rich": {
+            "name": [
+              {
+                "t": "Cartazes",
+                "st": {
+                  "size": 0.44,
+                  "caps": "low",
+                  "gap": -5
+                }
+              }
+            ]
+          },
+          "semLado": {
+            "l": 41
+          },
+          "cols": {
+            "l": 12
+          },
+          "blocks": [
+            {
+              "id": "vv00qlo",
+              "t": "p",
+              "text": "Aqui entra o texto principal da pasta. Ele aparece na folha do fichário, com a primeira letra em destaque, e pode ser trocado direto na página ou no painel do editor."
+            },
+            {
+              "id": "d6u60i0",
+              "t": "p",
+              "text": "Cada parágrafo é separado por uma linha em branco. As imagens e os bilhetes podem ser arrastados por quem visita o site."
+            },
+            {
+              "id": "nwluusx",
+              "t": "p",
+              "text": "Use este espaço para contar a história do assunto: de onde veio, por que importa e o que a pessoa vai encontrar entre as imagens espalhadas mais abaixo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "Espaços",
+      "description": "Descrição da segunda divisão, com uma única pasta.",
+      "folders": [
+        {
+          "id": "arquitetura",
+          "name": "Arquitetura",
+          "color": "#0f7b68",
+          "photo": "assets/demo/escada.svg",
+          "photoCaption": "Arquitetura",
+          "photoSource": "",
+          "body": "Aqui entra o texto principal da pasta. Ele aparece na folha do fichário, com a primeira letra em destaque, e pode ser trocado direto na página ou no painel do editor.\n\nUse este espaço para contar a história do assunto: de onde veio, por que importa e o que a pessoa vai encontrar entre as imagens espalhadas mais abaixo.\n\nCada parágrafo é separado por uma linha em branco. As imagens e os bilhetes podem ser arrastados por quem visita o site.",
+          "facts": [
+            {
+              "label": "Início:",
+              "value": "2026"
+            },
+            {
+              "label": "Local:",
+              "value": "Cidade, Estado"
+            }
+          ],
+          "items": [
+            {
+              "id": "d15",
+              "type": "note",
+              "title": "Primeira nota",
+              "text": "Combine imagens, bilhetes e vídeos do jeito que quiser.",
+              "color": "#86c5b9",
+              "x": 8,
+              "y": 70,
+              "w": 45,
+              "rot": -1.5,
+              "torn": true
+            },
+            {
+              "id": "d16",
+              "type": "image",
+              "src": "assets/demo/escada.svg",
+              "x": 48,
+              "y": 66,
+              "w": 32,
+              "rot": 3,
+              "frame": "white",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito",
+              "clip": true
+            },
+            {
+              "id": "d17",
+              "type": "image",
+              "src": "assets/demo/fachada.svg",
+              "x": 5,
+              "y": 102,
+              "w": 50,
+              "rot": -2,
+              "frame": "white",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito"
+            },
+            {
+              "id": "d18",
+              "type": "image",
+              "src": "assets/demo/formas.svg",
+              "x": 50,
+              "y": 123,
+              "w": 38,
+              "rot": 4,
+              "frame": "white",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito"
+            },
+            {
+              "id": "d19",
+              "type": "note",
+              "title": "Segunda nota",
+              "text": "As posições, os tamanhos e a rotação são editáveis.",
+              "color": "#9ab4f5",
+              "x": 12,
+              "y": 136,
+              "w": 44,
+              "rot": 1
+            }
+          ],
+          "rich": {
+            "name": [
+              {
+                "t": "Arquitetura",
+                "st": {
+                  "size": 0.44,
+                  "caps": "low",
+                  "gap": -5
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "Imagens",
+      "description": "Descrição da terceira divisão. Uma divisão pode ter quantas pastas você quiser.",
+      "folders": [
+        {
+          "id": "fotografia",
+          "name": "Fotografia",
+          "color": "#4a5568",
+          "photo": "",
+          "photoCaption": "Fotografia",
+          "photoSource": "",
+          "body": "Aqui entra o texto principal da pasta. Ele aparece na folha do fichário, com a primeira letra em destaque, e pode ser trocado direto na página ou no painel do editor.\n\nUse este espaço para contar a história do assunto: de onde veio, por que importa e o que a pessoa vai encontrar entre as imagens espalhadas mais abaixo.\n\nCada parágrafo é separado por uma linha em branco. As imagens e os bilhetes podem ser arrastados por quem visita o site.",
+          "items": [
+            {
+              "id": "d20",
+              "type": "image",
+              "src": "assets/demo/planta.svg",
+              "x": 40,
+              "y": 87,
+              "w": 44,
+              "rot": 2,
+              "frame": "white",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito"
+            },
+            {
+              "id": "d21",
+              "type": "image",
+              "src": "assets/demo/disco.svg",
+              "x": -13,
+              "y": 68,
+              "w": 47,
+              "rot": 6,
+              "frame": "cut",
+              "caption": "Recorte com fundo transparente",
+              "source": "Fonte ou crédito"
+            },
+            {
+              "id": "d22",
+              "type": "note",
+              "title": "Bilhete azul (2026)",
+              "text": "Um bilhete tem título, texto e cor. Arraste para ver o que está embaixo.",
+              "color": "#9ab4f5",
+              "x": 34,
+              "y": 74,
+              "w": 47,
+              "rot": 2
+            },
+            {
+              "id": "d23",
+              "type": "image",
+              "src": "assets/demo/fachada.svg",
+              "x": 48,
+              "y": 93,
+              "w": 38,
+              "rot": 2,
+              "frame": "white",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito",
+              "clip": true
+            },
+            {
+              "id": "d24",
+              "type": "image",
+              "src": "assets/demo/torre.svg",
+              "x": 6,
+              "y": 138,
+              "w": 29,
+              "rot": -4,
+              "frame": "white",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito"
+            },
+            {
+              "id": "d25",
+              "type": "image",
+              "src": "assets/demo/planta.svg",
+              "x": 39,
+              "y": 145,
+              "w": 42,
+              "rot": 1,
+              "frame": "none",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito"
+            },
+            {
+              "id": "d26",
+              "type": "note",
+              "title": "Bilhete amarelo",
+              "text": "Clique numa imagem para ampliar. O título e a fonte aparecem ao lado.",
+              "color": "#ffe27a",
+              "x": 22,
+              "y": 134,
+              "w": 44,
+              "rot": 1
+            },
+            {
+              "id": "d27",
+              "type": "image",
+              "src": "assets/demo/arcos.svg",
+              "x": 44,
+              "y": 172,
+              "w": 44,
+              "rot": 1,
+              "frame": "black",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito"
+            }
+          ],
+          "rich": {
+            "name": [
+              {
+                "t": "Fotografia",
+                "st": {
+                  "size": 0.44,
+                  "caps": "low",
+                  "gap": -5
+                }
+              }
+            ]
+          },
+          "ficha": {
+            "lado": "",
+            "blocks": [
+              {
+                "id": "lgfcgit",
+                "t": "p",
+                "text": ""
+              }
+            ]
+          },
+          "capitular": false,
+          "blocks": [
+            {
+              "id": "d7i9squ",
+              "t": "p",
+              "text": "Aqui entra o texto principal da pasta. Ele aparece na folha do fichário, com a primeira letra em destaque, e pode ser trocado direto na página ou no painel do editor."
+            },
+            {
+              "id": "zd6micg",
+              "t": "p",
+              "text": "Use este espaço para contar a história do assunto: de onde veio, por que importa e o que a pessoa vai encontrar entre as imagens espalhadas mais abaixo."
+            },
+            {
+              "id": "z15m7zu",
+              "t": "p",
+              "text": "Cada parágrafo é separado por uma linha em branco. As imagens e os bilhetes podem ser arrastados por quem visita o site."
+            }
+          ]
+        },
+        {
+          "id": "ilustracao",
+          "name": "Ilustração",
+          "color": "#ffe92e",
+          "photo": "",
+          "photoCaption": "Ilustração",
+          "photoSource": "",
+          "body": "Esdsrecccrc\n\nAqui entra o texto principal da pasta. Ele aparece na folha do fichário, com a primeira letra em destaque, e pode ser trocado direto na página ou no painel do editor.\n\nUse este espaço para contar a história do assunto: de onde veio, por que importa e o que a pessoa vai encontrar entre as imagens espalhadas mais abaixo.\n\nCada parágrafo é separado por uma linha em branco. As imagens e os bilhetes podem ser arrastados por quem visita o site.\n\n\n\n\n\n\n\n",
+          "items": [
+            {
+              "id": "d28",
+              "type": "image",
+              "src": "assets/demo/arcos.svg",
+              "x": 5,
+              "y": 68,
+              "w": 52,
+              "rot": 1.5,
+              "frame": "black",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito"
+            },
+            {
+              "id": "d29",
+              "type": "note",
+              "title": "Título do bilhete",
+              "text": "Texto curto sobre a imagem que está ao lado.",
+              "color": "#ffe27a",
+              "x": 0,
+              "y": 63,
+              "w": 34,
+              "rot": -1
+            },
+            {
+              "id": "d30",
+              "type": "image",
+              "src": "assets/demo/formas.svg",
+              "x": 58,
+              "y": 80,
+              "w": 30,
+              "rot": 5,
+              "frame": "white",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito"
+            },
+            {
+              "id": "d31",
+              "type": "note",
+              "title": "Outro assunto",
+              "text": "Bilhetes podem ter a borda rasgada, como papel arrancado de um caderno.",
+              "color": "#e58fa8",
+              "x": 26,
+              "y": 117,
+              "w": 46,
+              "rot": 2,
+              "torn": true
+            },
+            {
+              "id": "d32",
+              "type": "image",
+              "src": "assets/demo/escada.svg",
+              "x": 58,
+              "y": 129,
+              "w": 30,
+              "rot": -3,
+              "frame": "black",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito",
+              "clip": true
+            },
+            {
+              "id": "d33",
+              "type": "video",
+              "title": "Vídeo ou link",
+              "text": "Coloque um endereço do YouTube",
+              "url": "",
+              "color": "#d8201c",
+              "x": 8,
+              "y": 154,
+              "w": 32,
+              "rot": 0
+            }
+          ],
+          "ficha": {
+            "lado": "",
+            "blocks": []
+          },
+          "photoAt": {
+            "x": 10.3,
+            "y": 16.9,
+            "w": 23,
+            "rot": -1.6
+          },
+          "cols": {
+            "l": 12
+          },
+          "blocks": [
+            {
+              "id": "qvpcv80",
+              "t": "p",
+              "text": "Esdsrecccrc",
+              "styles": {
+                "text": {
+                  "align": "center"
+                }
+              }
+            },
+            {
+              "id": "sxaatpc",
+              "t": "p",
+              "text": "Aqui entra o texto principal da pasta. Ele aparece na folha do fichário, com a primeira letra em destaque, e pode ser trocado direto na página ou no painel do editor.",
+              "rich": {
+                "text": [
+                  {
+                    "t": "Aqui "
+                  },
+                  {
+                    "t": "entra o texto principal da",
+                    "st": {
+                      "bg": "#d3e8da"
+                    }
+                  },
+                  {
+                    "t": " pasta. Ele aparece na folha do fichário, com a primeira letra em "
+                  },
+                  {
+                    "t": "destaque, e pode",
+                    "st": {
+                      "bg": "#f7d6e5"
+                    }
+                  },
+                  {
+                    "t": " ser "
+                  },
+                  {
+                    "t": "trocado direto na página",
+                    "st": {
+                      "bg": "#fbeab0"
+                    }
+                  },
+                  {
+                    "t": " ou no painel do editor."
+                  }
+                ]
+              }
+            },
+            {
+              "id": "1q0ohm6",
+              "t": "p",
+              "text": "Use este espaço para contar a história do assunto: de onde veio, por que importa e o que a pessoa vai encontrar entre as imagens espalhadas mais abaixo.",
+              "rich": {
+                "text": [
+                  {
+                    "t": "Use este espaço"
+                  },
+                  {
+                    "t": " para contar a história do",
+                    "st": {
+                      "bg": "#fbeab0"
+                    }
+                  },
+                  {
+                    "t": " assunto: de onde veio, por que importa e o que a pessoa vai encontrar entre as imagens espalhadas mais abaixo."
+                  }
+                ]
+              }
+            },
+            {
+              "id": "nkl51eq",
+              "t": "p",
+              "text": "Cada parágrafo é separado por uma linha em branco. As imagens e os bilhetes podem ser arrastados por quem visita o site."
+            },
+            {
+              "id": "1yb3hkx",
+              "t": "p",
+              "text": ""
+            },
+            {
+              "id": "rjw3rdz",
+              "t": "p",
+              "text": ""
+            },
+            {
+              "id": "16zufl4",
+              "t": "p",
+              "text": ""
+            },
+            {
+              "id": "0b1wlpj",
+              "t": "p",
+              "text": ""
+            }
+          ],
+          "semLado": {
+            "l": 33.5
+          },
+          "rich": {
+            "name": [
+              {
+                "t": "Ilustração",
+                "st": {
+                  "size": 0.44,
+                  "caps": "low",
+                  "gap": -5
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "filme",
+          "name": "Filme",
+          "color": "#050505",
+          "photo": "assets/demo/formas.svg",
+          "photoCaption": "Filme",
+          "photoSource": "",
+          "body": "Aqui entra o texto principal da pasta. Ele aparece na folha do fichário, com a primeira letra em destaque, e pode ser trocado direto na página ou no painel do editor.\n\nUse este espaço para contar a história do assunto: de onde veio, por que importa e o que a pessoa vai encontrar entre as imagens espalhadas mais abaixo.\n\nCada parágrafo é separado por uma linha em branco. As imagens e os bilhetes podem ser arrastados por quem visita o site.",
+          "facts": [
+            {
+              "label": "Início:",
+              "value": "2026"
+            },
+            {
+              "label": "Local:",
+              "value": "Cidade, Estado"
+            }
+          ],
+          "items": [
+            {
+              "id": "d34",
+              "type": "note",
+              "title": "Primeira nota",
+              "text": "Combine imagens, bilhetes e vídeos do jeito que quiser.",
+              "color": "#86c5b9",
+              "x": 8,
+              "y": 70,
+              "w": 45,
+              "rot": -1.5,
+              "torn": true
+            },
+            {
+              "id": "d35",
+              "type": "image",
+              "src": "assets/demo/escada.svg",
+              "x": 48,
+              "y": 66,
+              "w": 32,
+              "rot": 3,
+              "frame": "white",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito",
+              "clip": true
+            },
+            {
+              "id": "d36",
+              "type": "image",
+              "src": "assets/demo/fachada.svg",
+              "x": 5,
+              "y": 102,
+              "w": 50,
+              "rot": -2,
+              "frame": "white",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito"
+            },
+            {
+              "id": "d37",
+              "type": "image",
+              "src": "assets/demo/formas.svg",
+              "x": 50,
+              "y": 123,
+              "w": 38,
+              "rot": 4,
+              "frame": "white",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito"
+            },
+            {
+              "id": "d38",
+              "type": "note",
+              "title": "Segunda nota",
+              "text": "As posições, os tamanhos e a rotação são editáveis.",
+              "color": "#9ab4f5",
+              "x": 12,
+              "y": 136,
+              "w": 44,
+              "rot": 1
+            }
+          ],
+          "rich": {
+            "name": [
+              {
+                "t": "Filme",
+                "st": {
+                  "size": 0.44,
+                  "caps": "low",
+                  "gap": -5
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "b3knr2b",
+          "name": "Nova pasta",
+          "color": "#5a1d73",
+          "photo": "",
+          "body": "Escreva aqui o texto principal desta pasta.",
+          "facts": [],
+          "items": [],
+          "rich": {
+            "name": [
+              {
+                "t": "Nova pasta",
+                "st": {
+                  "size": 0.44,
+                  "caps": "low",
+                  "gap": -5
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "name": "Processo e memória",
+      "description": "Descrição da última divisão, que fica sempre aberta na base do fichário.",
+      "folders": [
+        {
+          "id": "cadernos",
+          "name": "Cadernos",
+          "color": "#d8201c",
+          "photo": "assets/demo/escada.svg",
+          "photoCaption": "Cadernos",
+          "photoSource": "",
+          "body": "Aqui entra o texto principal da pasta. Ele aparece na folha do fichário, com a primeira letra em destaque, e pode ser trocado direto na página ou no painel do editor.\n\nUse este espaço para contar a história do assunto: de onde veio, por que importa e o que a pessoa vai encontrar entre as imagens espalhadas mais abaixo.\n\nCada parágrafo é separado por uma linha em branco. As imagens e os bilhetes podem ser arrastados por quem visita o site.",
+          "facts": [
+            {
+              "label": "Início:",
+              "value": "2026"
+            },
+            {
+              "label": "Local:",
+              "value": "Cidade, Estado"
+            }
+          ],
+          "items": [
+            {
+              "id": "d39",
+              "type": "image",
+              "src": "assets/demo/planta.svg",
+              "x": 40,
+              "y": 87,
+              "w": 44,
+              "rot": 2,
+              "frame": "white",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito"
+            },
+            {
+              "id": "d40",
+              "type": "image",
+              "src": "assets/demo/disco.svg",
+              "x": -13,
+              "y": 68,
+              "w": 47,
+              "rot": 6,
+              "frame": "cut",
+              "caption": "Recorte com fundo transparente",
+              "source": "Fonte ou crédito"
+            },
+            {
+              "id": "d41",
+              "type": "note",
+              "title": "Bilhete azul (2026)",
+              "text": "Um bilhete tem título, texto e cor. Arraste para ver o que está embaixo.",
+              "color": "#9ab4f5",
+              "x": 34,
+              "y": 74,
+              "w": 47,
+              "rot": 2
+            },
+            {
+              "id": "d42",
+              "type": "image",
+              "src": "assets/demo/fachada.svg",
+              "x": 48,
+              "y": 93,
+              "w": 38,
+              "rot": 2,
+              "frame": "white",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito",
+              "clip": true
+            },
+            {
+              "id": "d43",
+              "type": "image",
+              "src": "assets/demo/torre.svg",
+              "x": 6,
+              "y": 138,
+              "w": 29,
+              "rot": -4,
+              "frame": "white",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito"
+            },
+            {
+              "id": "d44",
+              "type": "image",
+              "src": "assets/demo/planta.svg",
+              "x": 39,
+              "y": 145,
+              "w": 42,
+              "rot": 1,
+              "frame": "none",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito"
+            },
+            {
+              "id": "d45",
+              "type": "note",
+              "title": "Bilhete amarelo",
+              "text": "Clique numa imagem para ampliar. O título e a fonte aparecem ao lado.",
+              "color": "#ffe27a",
+              "x": 22,
+              "y": 134,
+              "w": 44,
+              "rot": 1
+            },
+            {
+              "id": "d46",
+              "type": "image",
+              "src": "assets/demo/arcos.svg",
+              "x": 44,
+              "y": 172,
+              "w": 44,
+              "rot": 1,
+              "frame": "black",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito"
+            }
+          ],
+          "rich": {
+            "name": [
+              {
+                "t": "Cadernos",
+                "st": {
+                  "size": 0.44,
+                  "caps": "low",
+                  "gap": -5
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "colecao",
+          "name": "Coleção",
+          "color": "#1f4bdc",
+          "photo": "assets/demo/torre.svg",
+          "photoCaption": "Coleção",
+          "photoSource": "",
+          "body": "Aqui entra o texto principal da pasta. Ele aparece na folha do fichário, com a primeira letra em destaque, e pode ser trocado direto na página ou no painel do editor.\n\nUse este espaço para contar a história do assunto: de onde veio, por que importa e o que a pessoa vai encontrar entre as imagens espalhadas mais abaixo.\n\nCada parágrafo é separado por uma linha em branco. As imagens e os bilhetes podem ser arrastados por quem visita o site.",
+          "facts": [
+            {
+              "label": "Início:",
+              "value": "2026"
+            },
+            {
+              "label": "Local:",
+              "value": "Cidade, Estado"
+            }
+          ],
+          "items": [
+            {
+              "id": "d47",
+              "type": "image",
+              "src": "assets/demo/arcos.svg",
+              "x": 5,
+              "y": 68,
+              "w": 52,
+              "rot": 1.5,
+              "frame": "black",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito"
+            },
+            {
+              "id": "d48",
+              "type": "note",
+              "title": "Título do bilhete",
+              "text": "Texto curto sobre a imagem que está ao lado.",
+              "color": "#ffe27a",
+              "x": 0,
+              "y": 63,
+              "w": 34,
+              "rot": -1
+            },
+            {
+              "id": "d49",
+              "type": "image",
+              "src": "assets/demo/formas.svg",
+              "x": 58,
+              "y": 80,
+              "w": 30,
+              "rot": 5,
+              "frame": "white",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito"
+            },
+            {
+              "id": "d50",
+              "type": "note",
+              "title": "Outro assunto",
+              "text": "Bilhetes podem ter a borda rasgada, como papel arrancado de um caderno.",
+              "color": "#e58fa8",
+              "x": 26,
+              "y": 117,
+              "w": 46,
+              "rot": 2,
+              "torn": true
+            },
+            {
+              "id": "d51",
+              "type": "image",
+              "src": "assets/demo/escada.svg",
+              "x": 58,
+              "y": 129,
+              "w": 30,
+              "rot": -3,
+              "frame": "black",
+              "caption": "Título da imagem",
+              "source": "Fonte ou crédito",
+              "clip": true
+            },
+            {
+              "id": "d52",
+              "type": "video",
+              "title": "Vídeo ou link",
+              "text": "Coloque um endereço do YouTube",
+              "url": "",
+              "color": "#d8201c",
+              "x": 8,
+              "y": 154,
+              "w": 32,
+              "rot": 0
+            }
+          ],
+          "rich": {
+            "name": [
+              {
+                "t": "Coleção",
+                "st": {
+                  "size": 0.44,
+                  "caps": "low",
+                  "gap": -5
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
