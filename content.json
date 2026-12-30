@@ -10,25 +10,24 @@
     "footer": "escrita humana",
     "aboutLabel": "Sobre",
     "colors": {
-      "bg": "#efeae0",
-      "ink": "#21160c",
-      "muted": "#4a331d",
-      "accent": "#ffe92e",
-      "close": "#ff1a10",
-      "caption": "#1f4bdc",
-      "paper": "#f8f6f2"
+      "bg": "#f6ece0",
+      "ink": "#2b2f1b",
+      "muted": "#4f5637",
+      "accent": "#d3856a",
+      "close": "#d3856a",
+      "caption": "#474b32",
+      "paper": "#fbf5ec"
     },
     "fonts": {
-      "logo": "Young Serif",
-      "display": "Young Serif",
-      "body": "EB Garamond",
-      "mono": "Barlow Condensed",
-      "text": "Barlow Condensed"
+      "logo": "Newsreader",
+      "display": "Newsreader",
+      "body": "Newsreader",
+      "mono": "Newsreader"
     },
     "customFonts": [],
     "look": {
-      "skin": "natural",
-      "bg": "algodao",
+      "skin": "minimo",
+      "bg": "",
       "bgSrc": "",
       "bgSize": 640,
       "relief": "suave",
@@ -40,8 +39,9 @@
         "height": 62
       },
       "titleFx": "nenhum",
-      "sheet": "pautado",
-      "rough": ""
+      "sheet": "sulfite",
+      "rough": "",
+      "outline": ""
     },
     "dials": [
       {
@@ -83,124 +83,17 @@
         {
           "t": "Escritora.",
           "st": {
-            "size": 1.2
+            "i": true,
+            "size": 1.06
           }
         }
       ],
       "heroTitle": [
         {
-          "t": "s",
+          "t": "stêphaníe huber",
           "st": {
             "caps": "no",
-            "gap": -8,
-            "par": 7,
-            "size": 0.7
-          }
-        },
-        {
-          "t": "t",
-          "st": {
-            "caps": "no",
-            "gap": -8,
-            "par": 4,
-            "size": 0.7
-          }
-        },
-        {
-          "t": "êp",
-          "st": {
-            "caps": "no",
-            "gap": -8,
-            "par": 5,
-            "size": 0.7
-          }
-        },
-        {
-          "t": "h",
-          "st": {
-            "caps": "no",
-            "gap": -8,
-            "par": 2,
-            "size": 0.7
-          }
-        },
-        {
-          "t": "a",
-          "st": {
-            "caps": "no",
-            "gap": -8,
-            "par": 4,
-            "size": 0.7
-          }
-        },
-        {
-          "t": "n",
-          "st": {
-            "caps": "no",
-            "gap": -8,
-            "par": 5,
-            "size": 0.7
-          }
-        },
-        {
-          "t": "í",
-          "st": {
-            "caps": "no",
-            "gap": -8,
-            "par": 6,
-            "size": 0.7
-          }
-        },
-        {
-          "t": "e ",
-          "st": {
-            "caps": "no",
-            "gap": -8,
-            "size": 0.7
-          }
-        },
-        {
-          "t": "h",
-          "st": {
-            "caps": "no",
-            "gap": -8,
-            "par": 4,
-            "size": 0.7
-          }
-        },
-        {
-          "t": "u",
-          "st": {
-            "caps": "no",
-            "gap": -8,
-            "par": 3,
-            "size": 0.7
-          }
-        },
-        {
-          "t": "b",
-          "st": {
-            "caps": "no",
-            "gap": -8,
-            "par": 8,
-            "size": 0.7
-          }
-        },
-        {
-          "t": "e",
-          "st": {
-            "caps": "no",
-            "gap": -8,
-            "par": 7,
-            "size": 0.7
-          }
-        },
-        {
-          "t": "r",
-          "st": {
-            "caps": "no",
-            "gap": -8,
-            "size": 0.7
+            "size": 0.81
           }
         }
       ]
@@ -272,7 +165,7 @@
         {
           "id": "identidade",
           "name": "Identidade",
-          "color": "#161d27",
+          "color": "#595b3c",
           "photo": "assets/demo/retrato.svg",
           "photoCaption": "Identidade",
           "photoSource": "",
@@ -317,7 +210,7 @@
               "type": "note",
               "title": "Bilhete azul (2026)",
               "text": "Um bilhete tem título, texto e cor. Arraste para ver o que está embaixo.",
-              "color": "#9ab4f5",
+              "color": "#aea582",
               "x": 34,
               "y": 74,
               "w": 47,
@@ -365,7 +258,7 @@
               "type": "note",
               "title": "Bilhete amarelo",
               "text": "Clique numa imagem para ampliar. O título e a fonte aparecem ao lado.",
-              "color": "#ffe27a",
+              "color": "#dcceb5",
               "x": 22,
               "y": 134,
               "w": 44,
@@ -411,12 +304,11 @@
                 "st": {
                   "size": 0.44,
                   "caps": "low",
-                  "gap": -5
+                  "gap": -1
                 }
               }
             ]
           },
-          "sheet": "preto",
           "photoAt": {
             "x": 11.2,
             "y": 4.2,
@@ -433,7 +325,7 @@
         {
           "id": "cartazes",
           "name": "Cartazes",
-          "color": "#200d09",
+          "color": "#d3856a",
           "photo": "",
           "photoCaption": "Cartazes",
           "photoSource": "",
@@ -454,7 +346,7 @@
               "type": "note",
               "title": "Outro assunto",
               "text": "Bilhetes podem ter a borda rasgada, como papel arrancado de um caderno.",
-              "color": "#e58fa8",
+              "color": "#d3856a",
               "x": 11.4,
               "y": 116.5,
               "w": 46,
@@ -480,7 +372,7 @@
               "title": "Vídeo ou link",
               "text": "Coloque um endereço do YouTube",
               "url": "",
-              "color": "#d8201c",
+              "color": "#474b32",
               "x": 8,
               "y": 154,
               "w": 32,
@@ -514,7 +406,7 @@
                 "st": {
                   "size": 0.44,
                   "caps": "low",
-                  "gap": -5
+                  "gap": -1
                 }
               }
             ]
@@ -553,7 +445,7 @@
         {
           "id": "8m7afvj",
           "name": "Nova pasta",
-          "color": "#163733",
+          "color": "#474b32",
           "photo": "",
           "body": "Escreva aqui o texto principal desta pasta.\n\nlklkl\n\nkjlkjlk\n\n",
           "items": [],
@@ -564,7 +456,7 @@
                 "st": {
                   "size": 0.44,
                   "caps": "low",
-                  "gap": -5
+                  "gap": -1
                 }
               }
             ]
@@ -601,7 +493,7 @@
         {
           "id": "ommtfok",
           "name": "Nova pasta",
-          "color": "#221d11",
+          "color": "#dcceb5",
           "photo": "",
           "body": "Escreva aqui o texto principal desta pasta.\n\n\n\nksdjjksdjs\n\n\n\nefesaf\neweweweew\nwewewew\newewwrkajrieohtwejht ekfjkfj klfk \n\neksajrajfa\n\nfds\n\nf\n\nsdfd\n\nfsdfs\n\nfd",
           "items": [],
@@ -612,7 +504,7 @@
                 "st": {
                   "size": 0.44,
                   "caps": "low",
-                  "gap": -5
+                  "gap": -1
                 }
               }
             ]
@@ -691,13 +583,12 @@
               "text": "fd"
             }
           ],
-          "titleFont": "Antonio",
-          "sheet": "pautado"
+          "titleFont": "Antonio"
         },
         {
           "id": "66ppa5u",
           "name": "Nova pasta",
-          "color": "#182030",
+          "color": "#747452",
           "photo": "",
           "body": "Escreva aqui o texto principal desta pasta.",
           "items": [],
@@ -708,7 +599,7 @@
                 "st": {
                   "size": 0.44,
                   "caps": "low",
-                  "gap": -5
+                  "gap": -1
                 }
               }
             ]
@@ -720,7 +611,7 @@
           {
             "t": "Descrição da primeira divisão. Ela aparece quando o mouse passa sobre a faixa.\nEdite este texto clicando nele no modo de edição.",
             "st": {
-              "size": 1.8
+              "size": 1
             }
           }
         ]
@@ -734,7 +625,7 @@
         {
           "id": "arquitetura",
           "name": "Arquitetura",
-          "color": "#b23a48",
+          "color": "#f2e4d3",
           "photo": "assets/demo/escada.svg",
           "photoCaption": "Arquitetura",
           "photoSource": "",
@@ -755,7 +646,7 @@
               "type": "note",
               "title": "Primeira nota",
               "text": "Combine imagens, bilhetes e vídeos do jeito que quiser.",
-              "color": "#86c5b9",
+              "color": "#747452",
               "x": 8,
               "y": 70,
               "w": 45,
@@ -804,7 +695,7 @@
               "type": "note",
               "title": "Segunda nota",
               "text": "As posições, os tamanhos e a rotação são editáveis.",
-              "color": "#9ab4f5",
+              "color": "#aea582",
               "x": 12,
               "y": 136,
               "w": 44,
@@ -818,7 +709,7 @@
                 "st": {
                   "size": 0.44,
                   "caps": "low",
-                  "gap": -5
+                  "gap": -1
                 }
               }
             ]
@@ -830,7 +721,7 @@
           {
             "t": "Descrição da segunda divisão, com uma única pasta.",
             "st": {
-              "size": 1.8
+              "size": 1
             }
           }
         ]
@@ -844,7 +735,7 @@
         {
           "id": "fotografia",
           "name": "Fotografia",
-          "color": "#0354ce",
+          "color": "#747452",
           "photo": "",
           "photoCaption": "Fotografia",
           "photoSource": "",
@@ -879,7 +770,7 @@
               "type": "note",
               "title": "Bilhete azul (2026)",
               "text": "Um bilhete tem título, texto e cor. Arraste para ver o que está embaixo.",
-              "color": "#9ab4f5",
+              "color": "#aea582",
               "x": 34,
               "y": 74,
               "w": 47,
@@ -927,7 +818,7 @@
               "type": "note",
               "title": "Bilhete amarelo",
               "text": "Clique numa imagem para ampliar. O título e a fonte aparecem ao lado.",
-              "color": "#ffe27a",
+              "color": "#dcceb5",
               "x": 22,
               "y": 134,
               "w": 44,
@@ -953,7 +844,7 @@
                 "st": {
                   "size": 0.44,
                   "caps": "low",
-                  "gap": -5
+                  "gap": -1
                 }
               }
             ]
@@ -990,7 +881,7 @@
         {
           "id": "ilustracao",
           "name": "Ilustração",
-          "color": "#0c17b6",
+          "color": "#d3856a",
           "photo": "",
           "photoCaption": "Ilustração",
           "photoSource": "",
@@ -1146,7 +1037,7 @@
                 "st": {
                   "size": 0.44,
                   "caps": "low",
-                  "gap": -5
+                  "gap": -1
                 }
               }
             ]
@@ -1155,7 +1046,7 @@
         {
           "id": "filme",
           "name": "Filme",
-          "color": "#053a8f",
+          "color": "#aea582",
           "photo": "assets/demo/formas.svg",
           "photoCaption": "Filme",
           "photoSource": "",
@@ -1176,7 +1067,7 @@
               "type": "note",
               "title": "Primeira nota",
               "text": "Combine imagens, bilhetes e vídeos do jeito que quiser.",
-              "color": "#86c5b9",
+              "color": "#747452",
               "x": 8,
               "y": 70,
               "w": 45,
@@ -1225,7 +1116,7 @@
               "type": "note",
               "title": "Segunda nota",
               "text": "As posições, os tamanhos e a rotação são editáveis.",
-              "color": "#9ab4f5",
+              "color": "#aea582",
               "x": 12,
               "y": 136,
               "w": 44,
@@ -1239,7 +1130,7 @@
                 "st": {
                   "size": 0.44,
                   "caps": "low",
-                  "gap": -5
+                  "gap": -1
                 }
               }
             ]
@@ -1248,7 +1139,7 @@
         {
           "id": "b3knr2b",
           "name": "Nova pasta",
-          "color": "#030c8c",
+          "color": "#474b32",
           "photo": "",
           "body": "Escreva aqui o texto principal desta pasta.",
           "facts": [],
@@ -1260,7 +1151,7 @@
                 "st": {
                   "size": 0.44,
                   "caps": "low",
-                  "gap": -5
+                  "gap": -1
                 }
               }
             ]
@@ -1272,7 +1163,7 @@
           {
             "t": "Descrição da terceira divisão. Uma divisão pode ter quantas pastas você quiser.",
             "st": {
-              "size": 1.8
+              "size": 1
             }
           }
         ]
@@ -1286,7 +1177,7 @@
         {
           "id": "cadernos",
           "name": "Cadernos",
-          "color": "#4a5568",
+          "color": "#474b32",
           "photo": "assets/demo/escada.svg",
           "photoCaption": "Cadernos",
           "photoSource": "",
@@ -1331,7 +1222,7 @@
               "type": "note",
               "title": "Bilhete azul (2026)",
               "text": "Um bilhete tem título, texto e cor. Arraste para ver o que está embaixo.",
-              "color": "#9ab4f5",
+              "color": "#aea582",
               "x": 34,
               "y": 74,
               "w": 47,
@@ -1379,7 +1270,7 @@
               "type": "note",
               "title": "Bilhete amarelo",
               "text": "Clique numa imagem para ampliar. O título e a fonte aparecem ao lado.",
-              "color": "#ffe27a",
+              "color": "#dcceb5",
               "x": 22,
               "y": 134,
               "w": 44,
@@ -1405,7 +1296,7 @@
                 "st": {
                   "size": 0.44,
                   "caps": "low",
-                  "gap": -5
+                  "gap": -1
                 }
               }
             ]
@@ -1414,7 +1305,7 @@
         {
           "id": "colecao",
           "name": "Coleção",
-          "color": "#b23a48",
+          "color": "#d3856a",
           "photo": "assets/demo/torre.svg",
           "photoCaption": "Coleção",
           "photoSource": "",
@@ -1447,7 +1338,7 @@
               "type": "note",
               "title": "Título do bilhete",
               "text": "Texto curto sobre a imagem que está ao lado.",
-              "color": "#ffe27a",
+              "color": "#dcceb5",
               "x": 0,
               "y": 63,
               "w": 34,
@@ -1470,7 +1361,7 @@
               "type": "note",
               "title": "Outro assunto",
               "text": "Bilhetes podem ter a borda rasgada, como papel arrancado de um caderno.",
-              "color": "#e58fa8",
+              "color": "#d3856a",
               "x": 26,
               "y": 117,
               "w": 46,
@@ -1496,7 +1387,7 @@
               "title": "Vídeo ou link",
               "text": "Coloque um endereço do YouTube",
               "url": "",
-              "color": "#d8201c",
+              "color": "#474b32",
               "x": 8,
               "y": 154,
               "w": 32,
@@ -1510,7 +1401,7 @@
                 "st": {
                   "size": 0.44,
                   "caps": "low",
-                  "gap": -5
+                  "gap": -1
                 }
               }
             ]
@@ -1522,7 +1413,7 @@
           {
             "t": "Processo e memória",
             "st": {
-              "size": 1.8
+              "size": 1.12
             }
           }
         ],
@@ -1530,7 +1421,7 @@
           {
             "t": "Descrição da última divisão, que fica sempre aberta na base do fichário.",
             "st": {
-              "size": 1.8
+              "size": 1
             }
           }
         ]
