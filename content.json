@@ -5,7 +5,7 @@
       "src": "",
       "height": 36
     },
-    "heroTitle": "stêphanie huber",
+    "heroTitle": "stêphaníe huber",
     "heroText": "Escritora.",
     "footer": "escrita humana",
     "aboutLabel": "Sobre",
@@ -22,7 +22,8 @@
       "logo": "Young Serif",
       "display": "Young Serif",
       "body": "EB Garamond",
-      "mono": "IBM Plex Mono"
+      "mono": "Barlow Condensed",
+      "text": "Barlow Condensed"
     },
     "customFonts": [],
     "look": {
@@ -90,109 +91,116 @@
         {
           "t": "s",
           "st": {
-            "size": 0.71,
-            "b": false,
             "caps": "no",
-            "gap": -10,
-            "par": 3
+            "gap": -8,
+            "par": 7,
+            "size": 0.7
           }
         },
         {
           "t": "t",
           "st": {
-            "size": 0.71,
-            "b": false,
             "caps": "no",
-            "gap": -10,
-            "par": 1
+            "gap": -8,
+            "par": 4,
+            "size": 0.7
           }
         },
         {
-          "t": "ê",
+          "t": "êp",
           "st": {
-            "size": 0.71,
-            "b": false,
             "caps": "no",
-            "gap": -10,
-            "par": 3
+            "gap": -8,
+            "par": 5,
+            "size": 0.7
           }
         },
         {
-          "t": "ph",
+          "t": "h",
           "st": {
-            "size": 0.71,
-            "b": false,
             "caps": "no",
-            "gap": -10,
-            "par": 2
+            "gap": -8,
+            "par": 2,
+            "size": 0.7
           }
         },
         {
-          "t": "an",
+          "t": "a",
           "st": {
-            "size": 0.71,
-            "b": false,
             "caps": "no",
-            "gap": -10,
-            "par": 1
+            "gap": -8,
+            "par": 4,
+            "size": 0.7
           }
         },
         {
-          "t": "i",
+          "t": "n",
           "st": {
-            "size": 0.71,
-            "b": false,
             "caps": "no",
-            "gap": -10,
-            "par": 3
+            "gap": -8,
+            "par": 5,
+            "size": 0.7
           }
         },
         {
-          "t": "e h",
+          "t": "í",
           "st": {
-            "size": 0.71,
-            "b": false,
             "caps": "no",
-            "gap": -10
+            "gap": -8,
+            "par": 6,
+            "size": 0.7
+          }
+        },
+        {
+          "t": "e ",
+          "st": {
+            "caps": "no",
+            "gap": -8,
+            "size": 0.7
+          }
+        },
+        {
+          "t": "h",
+          "st": {
+            "caps": "no",
+            "gap": -8,
+            "par": 4,
+            "size": 0.7
           }
         },
         {
           "t": "u",
           "st": {
-            "size": 0.71,
-            "b": false,
             "caps": "no",
-            "gap": -10,
-            "par": 2
+            "gap": -8,
+            "par": 3,
+            "size": 0.7
           }
         },
         {
           "t": "b",
           "st": {
-            "size": 0.71,
-            "b": false,
             "caps": "no",
-            "gap": -10,
-            "par": 8
+            "gap": -8,
+            "par": 8,
+            "size": 0.7
           }
         },
         {
           "t": "e",
           "st": {
-            "size": 0.71,
-            "b": false,
             "caps": "no",
-            "gap": -10,
-            "par": 4
+            "gap": -8,
+            "par": 7,
+            "size": 0.7
           }
         },
         {
           "t": "r",
           "st": {
-            "size": 0.71,
-            "b": false,
             "caps": "no",
-            "gap": -10
+            "gap": -8,
+            "size": 0.7
           }
         }
       ]
@@ -296,8 +304,8 @@
               "id": "d2",
               "type": "image",
               "src": "assets/demo/disco.svg",
-              "x": 12.1,
-              "y": 40.3,
+              "x": 14,
+              "y": 51.6,
               "w": 36.2,
               "rot": -26.6,
               "frame": "cut",
@@ -367,8 +375,8 @@
               "id": "d8",
               "type": "image",
               "src": "assets/demo/arcos.svg",
-              "x": 44,
-              "y": 172,
+              "x": -0.6,
+              "y": 110.9,
               "w": 44,
               "rot": 1,
               "frame": "black",
@@ -408,7 +416,19 @@
               }
             ]
           },
-          "sheet": "preto"
+          "sheet": "preto",
+          "photoAt": {
+            "x": 11.2,
+            "y": 4.2,
+            "w": 23.4,
+            "rot": -1.6
+          },
+          "semLado": {
+            "l": 41
+          },
+          "cols": {
+            "l": 12
+          }
         },
         {
           "id": "cartazes",
@@ -666,7 +686,17 @@
             ]
           }
         }
-      ]
+      ],
+      "rich": {
+        "description": [
+          {
+            "t": "Descrição da primeira divisão. Ela aparece quando o mouse passa sobre a faixa.\nEdite este texto clicando nele no modo de edição.",
+            "st": {
+              "size": 1.8
+            }
+          }
+        ]
+      }
     },
     {
       "id": "s2",
@@ -766,7 +796,17 @@
             ]
           }
         }
-      ]
+      ],
+      "rich": {
+        "description": [
+          {
+            "t": "Descrição da segunda divisão, com uma única pasta.",
+            "st": {
+              "size": 1.8
+            }
+          }
+        ]
+      }
     },
     {
       "id": "s3",
@@ -959,7 +999,8 @@
               "rich": {
                 "text": [
                   {
-                    "t": "Aqui "
+                    "t": "Aqui ",
+                    "st": {}
                   },
                   {
                     "t": "entra o texto principal da",
@@ -968,7 +1009,8 @@
                     }
                   },
                   {
-                    "t": " pasta. Ele aparece na folha do fichário, com a primeira letra em "
+                    "t": " pasta. Ele aparece na folha do fichário, com a primeira letra em ",
+                    "st": {}
                   },
                   {
                     "t": "destaque, e pode",
@@ -977,7 +1019,8 @@
                     }
                   },
                   {
-                    "t": " ser "
+                    "t": " ser ",
+                    "st": {}
                   },
                   {
                     "t": "trocado direto na página",
@@ -986,7 +1029,8 @@
                     }
                   },
                   {
-                    "t": " ou no painel do editor."
+                    "t": " ou no painel do editor.",
+                    "st": {}
                   }
                 ]
               }
@@ -998,7 +1042,8 @@
               "rich": {
                 "text": [
                   {
-                    "t": "Use este espaço"
+                    "t": "Use este espaço",
+                    "st": {}
                   },
                   {
                     "t": " para contar a história do",
@@ -1007,7 +1052,8 @@
                     }
                   },
                   {
-                    "t": " assunto: de onde veio, por que importa e o que a pessoa vai encontrar entre as imagens espalhadas mais abaixo."
+                    "t": " assunto: de onde veio, por que importa e o que a pessoa vai encontrar entre as imagens espalhadas mais abaixo.",
+                    "st": {}
                   }
                 ]
               }
@@ -1019,7 +1065,8 @@
               "rich": {
                 "text": [
                   {
-                    "t": "Cada parágrafo é "
+                    "t": "Cada parágrafo é ",
+                    "st": {}
                   },
                   {
                     "t": "separado por uma linha em",
@@ -1028,7 +1075,8 @@
                     }
                   },
                   {
-                    "t": " "
+                    "t": " ",
+                    "st": {}
                   },
                   {
                     "t": "branco",
@@ -1038,7 +1086,8 @@
                     }
                   },
                   {
-                    "t": ". "
+                    "t": ". ",
+                    "st": {}
                   },
                   {
                     "t": "As imagens",
@@ -1047,7 +1096,8 @@
                     }
                   },
                   {
-                    "t": " e os bilhetes podem ser arrastados por quem visita o site."
+                    "t": " e os bilhetes podem ser arrastados por quem visita o site.",
+                    "st": {}
                   }
                 ]
               }
@@ -1188,7 +1238,17 @@
             ]
           }
         }
-      ]
+      ],
+      "rich": {
+        "description": [
+          {
+            "t": "Descrição da terceira divisão. Uma divisão pode ter quantas pastas você quiser.",
+            "st": {
+              "size": 1.8
+            }
+          }
+        ]
+      }
     },
     {
       "id": "s4",
@@ -1428,7 +1488,25 @@
             ]
           }
         }
-      ]
+      ],
+      "rich": {
+        "name": [
+          {
+            "t": "Processo e memória",
+            "st": {
+              "size": 1.8
+            }
+          }
+        ],
+        "description": [
+          {
+            "t": "Descrição da última divisão, que fica sempre aberta na base do fichário.",
+            "st": {
+              "size": 1.8
+            }
+          }
+        ]
+      }
     }
   ]
 }
