@@ -264,7 +264,7 @@
         {
           "id": "identidade",
           "name": "Identidade",
-          "color": "#1d3f73",
+          "color": "#161d27",
           "photo": "assets/demo/retrato.svg",
           "photoCaption": "Identidade",
           "photoSource": "",
@@ -413,7 +413,7 @@
         {
           "id": "cartazes",
           "name": "Cartazes",
-          "color": "#e2583e",
+          "color": "#200d09",
           "photo": "",
           "photoCaption": "Cartazes",
           "photoSource": "",
@@ -533,7 +533,7 @@
         {
           "id": "8m7afvj",
           "name": "Nova pasta",
-          "color": "#2f8f83",
+          "color": "#163733",
           "photo": "",
           "body": "Escreva aqui o texto principal desta pasta.",
           "items": [],
@@ -553,7 +553,7 @@
         {
           "id": "ommtfok",
           "name": "Nova pasta",
-          "color": "#f0b429",
+          "color": "#221d11",
           "photo": "",
           "body": "Escreva aqui o texto principal desta pasta.\n\n\n\nksdjjksdjs\n\n\n\nefesaf\neweweweew\nwewewew\newewwrkajrieohtwejht ekfjkfj klfk \n\neksajrajfa\n\nfds\n\nf\n\nsdfd\n\nfsdfs\n\nfd",
           "items": [],
@@ -649,7 +649,7 @@
         {
           "id": "66ppa5u",
           "name": "Nova pasta",
-          "color": "#4a5568",
+          "color": "#182030",
           "photo": "",
           "body": "Escreva aqui o texto principal desta pasta.",
           "items": [],
@@ -776,7 +776,7 @@
         {
           "id": "fotografia",
           "name": "Fotografia",
-          "color": "#1d3f73",
+          "color": "#0354ce",
           "photo": "",
           "photoCaption": "Fotografia",
           "photoSource": "",
@@ -922,85 +922,12 @@
         {
           "id": "ilustracao",
           "name": "Ilustração",
-          "color": "#e2583e",
+          "color": "#0c17b6",
           "photo": "",
           "photoCaption": "Ilustração",
           "photoSource": "",
-          "body": "Esdsrecccrc\n\nAqui entra o texto principal da pasta. Ele aparece na folha do fichário, com a primeira letra em destaque, e pode ser trocado direto na página ou no painel do editor.\n\nUse este espaço para contar a história do assunto: de onde veio, por que importa e o que a pessoa vai encontrar entre as imagens espalhadas mais abaixo.\n\nCada parágrafo é separado por uma linha em branco. As imagens e os bilhetes podem ser arrastados por quem visita o site.\n\n\n\n\n\n\n\n",
-          "items": [
-            {
-              "id": "d28",
-              "type": "image",
-              "src": "assets/demo/arcos.svg",
-              "x": 5,
-              "y": 68,
-              "w": 52,
-              "rot": 1.5,
-              "frame": "black",
-              "caption": "Título da imagem",
-              "source": "Fonte ou crédito"
-            },
-            {
-              "id": "d29",
-              "type": "note",
-              "title": "Título do bilhete",
-              "text": "Texto curto sobre a imagem que está ao lado.",
-              "color": "#ffe27a",
-              "x": 0,
-              "y": 63,
-              "w": 34,
-              "rot": -1
-            },
-            {
-              "id": "d30",
-              "type": "image",
-              "src": "assets/demo/formas.svg",
-              "x": 58,
-              "y": 80,
-              "w": 30,
-              "rot": 5,
-              "frame": "white",
-              "caption": "Título da imagem",
-              "source": "Fonte ou crédito"
-            },
-            {
-              "id": "d31",
-              "type": "note",
-              "title": "Outro assunto",
-              "text": "Bilhetes podem ter a borda rasgada, como papel arrancado de um caderno.",
-              "color": "#e58fa8",
-              "x": 26,
-              "y": 117,
-              "w": 46,
-              "rot": 2,
-              "torn": true
-            },
-            {
-              "id": "d32",
-              "type": "image",
-              "src": "assets/demo/escada.svg",
-              "x": 58,
-              "y": 129,
-              "w": 30,
-              "rot": -3,
-              "frame": "black",
-              "caption": "Título da imagem",
-              "source": "Fonte ou crédito",
-              "clip": true
-            },
-            {
-              "id": "d33",
-              "type": "video",
-              "title": "Vídeo ou link",
-              "text": "Coloque um endereço do YouTube",
-              "url": "",
-              "color": "#d8201c",
-              "x": 8,
-              "y": 154,
-              "w": 32,
-              "rot": 0
-            }
-          ],
+          "body": "Esdsrecccrc\n\nAqui entra o texto principal da pasta. Ele aparece na folha do fichário, com a primeira letra em destaque, e pode ser trocado direto na página ou no painel do editor.\n\nUse este espaço para contar a história do assunto: de onde veio, por que importa e o que a pessoa vai encontrar entre as imagens espalhadas mais abaixo.\n\nCada parágrafo é separado por uma linha em branco. As imagens e os bilhetes podem ser arrastados por quem visita o site.\n\n",
+          "items": [],
           "ficha": {
             "lado": "",
             "blocks": []
@@ -1088,25 +1015,45 @@
             {
               "id": "nkl51eq",
               "t": "p",
-              "text": "Cada parágrafo é separado por uma linha em branco. As imagens e os bilhetes podem ser arrastados por quem visita o site."
+              "text": "Cada parágrafo é separado por uma linha em branco. As imagens e os bilhetes podem ser arrastados por quem visita o site.",
+              "rich": {
+                "text": [
+                  {
+                    "t": "Cada parágrafo é "
+                  },
+                  {
+                    "t": "separado por uma linha em",
+                    "st": {
+                      "bg": "#fbeab0"
+                    }
+                  },
+                  {
+                    "t": " "
+                  },
+                  {
+                    "t": "branco",
+                    "st": {
+                      "u": true,
+                      "b": true
+                    }
+                  },
+                  {
+                    "t": ". "
+                  },
+                  {
+                    "t": "As imagens",
+                    "st": {
+                      "i": true
+                    }
+                  },
+                  {
+                    "t": " e os bilhetes podem ser arrastados por quem visita o site."
+                  }
+                ]
+              }
             },
             {
-              "id": "1yb3hkx",
-              "t": "p",
-              "text": ""
-            },
-            {
-              "id": "rjw3rdz",
-              "t": "p",
-              "text": ""
-            },
-            {
-              "id": "16zufl4",
-              "t": "p",
-              "text": ""
-            },
-            {
-              "id": "0b1wlpj",
+              "id": "9lkzjdx",
               "t": "p",
               "text": ""
             }
@@ -1130,7 +1077,7 @@
         {
           "id": "filme",
           "name": "Filme",
-          "color": "#f0b429",
+          "color": "#053a8f",
           "photo": "assets/demo/formas.svg",
           "photoCaption": "Filme",
           "photoSource": "",
@@ -1223,7 +1170,7 @@
         {
           "id": "b3knr2b",
           "name": "Nova pasta",
-          "color": "#2f8f83",
+          "color": "#030c8c",
           "photo": "",
           "body": "Escreva aqui o texto principal desta pasta.",
           "facts": [],
