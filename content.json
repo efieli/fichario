@@ -42,8 +42,18 @@
       "titleFx": "nenhum",
       "sheet": "pautado",
       "rough": "",
-      "outline": "",
-      "pura": true
+      "outline": "nenhum",
+      "pura": true,
+      "esp": {
+        "d": {
+          "fila": 10.2,
+          "lados": 27.6,
+          "fichaD": 22.1,
+          "folhaE": -10.2,
+          "topo": -5.1,
+          "capa": -17
+        }
+      }
     },
     "dials": [
       {
@@ -270,7 +280,13 @@
           "titleFx": "nenhum",
           "sheet": "sulfite",
           "rough": "",
-          "outline": ""
+          "outline": "",
+          "esp": {
+            "d": {
+              "capa": 68,
+              "topo": 45.9
+            }
+          }
         },
         "fonts": {
           "logo": "Newsreader",
