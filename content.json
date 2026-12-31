@@ -19,15 +19,16 @@
       "paper": "#fbf5ec"
     },
     "fonts": {
-      "logo": "Newsreader",
-      "display": "Newsreader",
-      "body": "Newsreader",
-      "mono": "Newsreader"
+      "logo": "Young Serif",
+      "display": "Young Serif",
+      "body": "EB Garamond",
+      "mono": "Barlow Condensed",
+      "text": "Barlow Condensed"
     },
     "customFonts": [],
     "look": {
-      "skin": "minimo",
-      "bg": "",
+      "skin": "natural",
+      "bg": "algodao",
       "bgSrc": "",
       "bgSize": 640,
       "relief": "suave",
@@ -39,9 +40,10 @@
         "height": 62
       },
       "titleFx": "nenhum",
-      "sheet": "sulfite",
+      "sheet": "pautado",
       "rough": "",
-      "outline": ""
+      "outline": "",
+      "pura": true
     },
     "dials": [
       {
@@ -83,17 +85,124 @@
         {
           "t": "Escritora.",
           "st": {
-            "i": true,
-            "size": 1.06
+            "size": 1.2
           }
         }
       ],
       "heroTitle": [
         {
-          "t": "stêphaníe huber",
+          "t": "s",
           "st": {
             "caps": "no",
-            "size": 0.81
+            "gap": -8,
+            "par": 7,
+            "size": 0.7
+          }
+        },
+        {
+          "t": "t",
+          "st": {
+            "caps": "no",
+            "gap": -8,
+            "par": 4,
+            "size": 0.7
+          }
+        },
+        {
+          "t": "êp",
+          "st": {
+            "caps": "no",
+            "gap": -8,
+            "par": 5,
+            "size": 0.7
+          }
+        },
+        {
+          "t": "h",
+          "st": {
+            "caps": "no",
+            "gap": -8,
+            "par": 2,
+            "size": 0.7
+          }
+        },
+        {
+          "t": "a",
+          "st": {
+            "caps": "no",
+            "gap": -8,
+            "par": 4,
+            "size": 0.7
+          }
+        },
+        {
+          "t": "n",
+          "st": {
+            "caps": "no",
+            "gap": -8,
+            "par": 5,
+            "size": 0.7
+          }
+        },
+        {
+          "t": "í",
+          "st": {
+            "caps": "no",
+            "gap": -8,
+            "par": 6,
+            "size": 0.7
+          }
+        },
+        {
+          "t": "e ",
+          "st": {
+            "caps": "no",
+            "gap": -8,
+            "size": 0.7
+          }
+        },
+        {
+          "t": "h",
+          "st": {
+            "caps": "no",
+            "gap": -8,
+            "par": 4,
+            "size": 0.7
+          }
+        },
+        {
+          "t": "u",
+          "st": {
+            "caps": "no",
+            "gap": -8,
+            "par": 3,
+            "size": 0.7
+          }
+        },
+        {
+          "t": "b",
+          "st": {
+            "caps": "no",
+            "gap": -8,
+            "par": 8,
+            "size": 0.7
+          }
+        },
+        {
+          "t": "e",
+          "st": {
+            "caps": "no",
+            "gap": -8,
+            "par": 7,
+            "size": 0.7
+          }
+        },
+        {
+          "t": "r",
+          "st": {
+            "caps": "no",
+            "gap": -8,
+            "size": 0.7
           }
         }
       ]
@@ -136,7 +245,234 @@
       }
     ],
     "semSobre": true,
-    "semTopo": true
+    "semTopo": true,
+    "temas": {
+      "atual": "kraft",
+      "padrao": "kraft",
+      "nomes": {
+        "kraft": "Kraft",
+        "minimo": "Minimalista"
+      },
+      "outro": {
+        "look": {
+          "skin": "minimo",
+          "bg": "",
+          "bgSrc": "",
+          "bgSize": 640,
+          "relief": "suave",
+          "edge": "",
+          "head": {
+            "type": "linha",
+            "tex": "cor",
+            "color": "#d8201c",
+            "height": 62
+          },
+          "titleFx": "nenhum",
+          "sheet": "sulfite",
+          "rough": "",
+          "outline": ""
+        },
+        "fonts": {
+          "logo": "Newsreader",
+          "display": "Newsreader",
+          "body": "Newsreader",
+          "mono": "Newsreader"
+        },
+        "titulo": [
+          {
+            "t": "stêphaníe huber",
+            "st": {
+              "caps": "no",
+              "size": 0.81
+            }
+          }
+        ],
+        "sub": [
+          {
+            "t": "Escritora.",
+            "st": {
+              "i": true,
+              "size": 1.06
+            }
+          }
+        ],
+        "s1.nome": null,
+        "s1.texto": [
+          {
+            "t": "Descrição da primeira divisão. Ela aparece quando o mouse passa sobre a faixa.\nEdite este texto clicando nele no modo de edição.",
+            "st": {
+              "size": 1
+            }
+          }
+        ],
+        "identidade.nome": [
+          {
+            "t": "Identidade",
+            "st": {
+              "size": 0.44,
+              "caps": "low",
+              "gap": -1
+            }
+          }
+        ],
+        "identidade.folha": null,
+        "cartazes.nome": [
+          {
+            "t": "Cartazes",
+            "st": {
+              "size": 0.44,
+              "caps": "low",
+              "gap": -1
+            }
+          }
+        ],
+        "cartazes.folha": null,
+        "8m7afvj.nome": [
+          {
+            "t": "Nova pasta",
+            "st": {
+              "size": 0.44,
+              "caps": "low",
+              "gap": -1
+            }
+          }
+        ],
+        "8m7afvj.folha": null,
+        "ommtfok.nome": [
+          {
+            "t": "Nova pasta",
+            "st": {
+              "size": 0.44,
+              "caps": "low",
+              "gap": -1
+            }
+          }
+        ],
+        "ommtfok.folha": null,
+        "66ppa5u.nome": [
+          {
+            "t": "Nova pasta",
+            "st": {
+              "size": 0.44,
+              "caps": "low",
+              "gap": -1
+            }
+          }
+        ],
+        "66ppa5u.folha": null,
+        "s2.nome": null,
+        "s2.texto": [
+          {
+            "t": "Descrição da segunda divisão, com uma única pasta.",
+            "st": {
+              "size": 1
+            }
+          }
+        ],
+        "arquitetura.nome": [
+          {
+            "t": "Arquitetura",
+            "st": {
+              "size": 0.44,
+              "caps": "low",
+              "gap": -1
+            }
+          }
+        ],
+        "arquitetura.folha": null,
+        "s3.nome": null,
+        "s3.texto": [
+          {
+            "t": "Descrição da terceira divisão. Uma divisão pode ter quantas pastas você quiser.",
+            "st": {
+              "size": 1
+            }
+          }
+        ],
+        "fotografia.nome": [
+          {
+            "t": "Fotografia",
+            "st": {
+              "size": 0.44,
+              "caps": "low",
+              "gap": -1
+            }
+          }
+        ],
+        "fotografia.folha": null,
+        "ilustracao.nome": [
+          {
+            "t": "Ilustração",
+            "st": {
+              "size": 0.44,
+              "caps": "low",
+              "gap": -1
+            }
+          }
+        ],
+        "ilustracao.folha": null,
+        "filme.nome": [
+          {
+            "t": "Filme",
+            "st": {
+              "size": 0.44,
+              "caps": "low",
+              "gap": -1
+            }
+          }
+        ],
+        "filme.folha": null,
+        "b3knr2b.nome": [
+          {
+            "t": "Nova pasta",
+            "st": {
+              "size": 0.44,
+              "caps": "low",
+              "gap": -1
+            }
+          }
+        ],
+        "b3knr2b.folha": null,
+        "s4.nome": [
+          {
+            "t": "Processo e memória",
+            "st": {
+              "size": 1.12
+            }
+          }
+        ],
+        "s4.texto": [
+          {
+            "t": "Descrição da última divisão, que fica sempre aberta na base do fichário.",
+            "st": {
+              "size": 1
+            }
+          }
+        ],
+        "cadernos.nome": [
+          {
+            "t": "Cadernos",
+            "st": {
+              "size": 0.44,
+              "caps": "low",
+              "gap": -1
+            }
+          }
+        ],
+        "cadernos.folha": null,
+        "colecao.nome": [
+          {
+            "t": "Coleção",
+            "st": {
+              "size": 0.44,
+              "caps": "low",
+              "gap": -1
+            }
+          }
+        ],
+        "colecao.folha": null
+      }
+    }
   },
   "about": {
     "title": "Um arquivo aberto, para mexer com as mãos.",
@@ -304,7 +640,7 @@
                 "st": {
                   "size": 0.44,
                   "caps": "low",
-                  "gap": -1
+                  "gap": -5
                 }
               }
             ]
@@ -320,7 +656,8 @@
           },
           "cols": {
             "l": 12
-          }
+          },
+          "sheet": "preto"
         },
         {
           "id": "cartazes",
@@ -406,7 +743,7 @@
                 "st": {
                   "size": 0.44,
                   "caps": "low",
-                  "gap": -1
+                  "gap": -5
                 }
               }
             ]
@@ -456,7 +793,7 @@
                 "st": {
                   "size": 0.44,
                   "caps": "low",
-                  "gap": -1
+                  "gap": -5
                 }
               }
             ]
@@ -504,7 +841,7 @@
                 "st": {
                   "size": 0.44,
                   "caps": "low",
-                  "gap": -1
+                  "gap": -5
                 }
               }
             ]
@@ -583,7 +920,8 @@
               "text": "fd"
             }
           ],
-          "titleFont": "Antonio"
+          "titleFont": "Antonio",
+          "sheet": "pautado"
         },
         {
           "id": "66ppa5u",
@@ -599,7 +937,7 @@
                 "st": {
                   "size": 0.44,
                   "caps": "low",
-                  "gap": -1
+                  "gap": -5
                 }
               }
             ]
@@ -611,7 +949,7 @@
           {
             "t": "Descrição da primeira divisão. Ela aparece quando o mouse passa sobre a faixa.\nEdite este texto clicando nele no modo de edição.",
             "st": {
-              "size": 1
+              "size": 1.8
             }
           }
         ]
@@ -709,7 +1047,7 @@
                 "st": {
                   "size": 0.44,
                   "caps": "low",
-                  "gap": -1
+                  "gap": -5
                 }
               }
             ]
@@ -721,7 +1059,7 @@
           {
             "t": "Descrição da segunda divisão, com uma única pasta.",
             "st": {
-              "size": 1
+              "size": 1.8
             }
           }
         ]
@@ -844,7 +1182,7 @@
                 "st": {
                   "size": 0.44,
                   "caps": "low",
-                  "gap": -1
+                  "gap": -5
                 }
               }
             ]
@@ -1037,7 +1375,7 @@
                 "st": {
                   "size": 0.44,
                   "caps": "low",
-                  "gap": -1
+                  "gap": -5
                 }
               }
             ]
@@ -1130,7 +1468,7 @@
                 "st": {
                   "size": 0.44,
                   "caps": "low",
-                  "gap": -1
+                  "gap": -5
                 }
               }
             ]
@@ -1151,7 +1489,7 @@
                 "st": {
                   "size": 0.44,
                   "caps": "low",
-                  "gap": -1
+                  "gap": -5
                 }
               }
             ]
@@ -1163,7 +1501,7 @@
           {
             "t": "Descrição da terceira divisão. Uma divisão pode ter quantas pastas você quiser.",
             "st": {
-              "size": 1
+              "size": 1.8
             }
           }
         ]
@@ -1296,7 +1634,7 @@
                 "st": {
                   "size": 0.44,
                   "caps": "low",
-                  "gap": -1
+                  "gap": -5
                 }
               }
             ]
@@ -1401,7 +1739,7 @@
                 "st": {
                   "size": 0.44,
                   "caps": "low",
-                  "gap": -1
+                  "gap": -5
                 }
               }
             ]
@@ -1413,7 +1751,7 @@
           {
             "t": "Processo e memória",
             "st": {
-              "size": 1.12
+              "size": 1.8
             }
           }
         ],
@@ -1421,7 +1759,7 @@
           {
             "t": "Descrição da última divisão, que fica sempre aberta na base do fichário.",
             "st": {
-              "size": 1
+              "size": 1.8
             }
           }
         ]
