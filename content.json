@@ -52,6 +52,13 @@
           "folhaE": -10.2,
           "capa": -14.8,
           "topo": 40.8
+        },
+        "m": {
+          "fila": 5.1,
+          "lados": -9.2,
+          "folhaE": -5.1,
+          "capa": -7.4,
+          "topo": 20.4
         }
       }
     },
@@ -238,7 +245,6 @@
         "v": 2
       }
     ],
-    "semSobre": true,
     "semTopo": true,
     "temas": {
       "atual": "kraft",
@@ -269,6 +275,10 @@
             "d": {
               "capa": 68,
               "topo": 45.9
+            },
+            "m": {
+              "capa": 34.0,
+              "topo": 22.9
             }
           }
         },
@@ -476,20 +486,161 @@
     "galeria": {}
   },
   "about": {
-    "title": "Um arquivo aberto, para mexer com as mãos.",
-    "text": "Aqui entra o texto principal da pasta. Ele aparece na folha do fichário, com a primeira letra em destaque, e pode ser trocado direto na página ou no painel do editor.\n\nUse este espaço para contar a história do assunto: de onde veio, por que importa e o que a pessoa vai encontrar entre as imagens espalhadas mais abaixo.\n\nCada parágrafo é separado por uma linha em branco. As imagens e os bilhetes podem ser arrastados por quem visita o site.\n\nAqui entra o texto principal da pasta. Ele aparece na folha do fichário, com a primeira letra em destaque, e pode ser trocado direto na página ou no painel do editor.\n\nUse este espaço para contar a história do assunto: de onde veio, por que importa e o que a pessoa vai encontrar entre as imagens espalhadas mais abaixo.\n\nCada parágrafo é separado por uma linha em branco. As imagens e os bilhetes podem ser arrastados por quem visita o site.\n\nAqui entra o texto principal da pasta. Ele aparece na folha do fichário, com a primeira letra em destaque, e pode ser trocado direto na página ou no painel do editor.\n\nUse este espaço para contar a história do assunto: de onde veio, por que importa e o que a pessoa vai encontrar entre as imagens espalhadas mais abaixo.\n\nCada parágrafo é separado por uma linha em branco. As imagens e os bilhetes podem ser arrastados por quem visita o site.",
+    "title": "que bom te ver chegando!",
+    "rich": {
+      "title": [
+        {
+          "t": "que bom te ver chegando!",
+          "st": {
+            "caps": "no"
+          }
+        }
+      ]
+    },
+    "text": "nasci no ano em que o Brasil foi tetracampeão mundial, em uma cidadezinha de vinte e cinco mil habitantes no interior do rio grande do sul.\n\naos 8 anos, sem saber, eu já estava descobrindo — assim mesmo, no gerúndio — minha obsessão pelas palavras. naquela época, ainda não era uma leitora voraz nem escrevia o tempo todo.\n\nminhas escolhas favoritas se revezavam entre jogar bola na calçada, chegar cedo na escola, caminhar pelo bairro observando as vitrines ou cantarolando as placas das ruas no ritmo das músicas que tocavam no rádio.\n\na fragmentos ordinários nasce do desejo de fazer da escrita um ofício.\n\ndeu certo, mas no meio do caminho algumas coisas mudaram. como sempre. agora uso essa newsletter para falar sobre literatura, amor, começos e recomeços e, claro, toda sorte de ordinariedades.\n\nas cartas são enviadas semanalmente.\n\n\n\nQuem escreve?\n\nStêphaníe [o nome ficou assim meio esquisito depois que me meti com numerologia] mas pode me chamar de Stê, sté, steph, ster.\n\ntenho 31 anos, sou formada em Direito, nesse momento vivo em Florianópolis e sou a titular exemplar de uma vida ordinária: penso neuroticamente, leio uns livros, escrevo, pratico exercícios, converso com senhoras na feira, cozinho boas comidas e me dedico a encontrar novas pessoas para amar.\n\njá fiz um bocado de coisas nessa vida e hoje trabalho com marketing o que significa, na prática, que ajudo pessoas a construírem suas marcas pessoais. também escrevo como fantasma 👻 para uma galera foda.\n\num abraço,\n\nstê.",
+    "blocks": [
+      {
+        "id": "sobre00",
+        "t": "p",
+        "text": "nasci no ano em que o Brasil foi tetracampeão mundial, em uma cidadezinha de vinte e cinco mil habitantes no interior do rio grande do sul."
+      },
+      {
+        "id": "sobre01",
+        "t": "p",
+        "text": "aos 8 anos, sem saber, eu já estava descobrindo — assim mesmo, no gerúndio — minha obsessão pelas palavras. naquela época, ainda não era uma leitora voraz nem escrevia o tempo todo."
+      },
+      {
+        "id": "sobre02",
+        "t": "p",
+        "text": "minhas escolhas favoritas se revezavam entre jogar bola na calçada, chegar cedo na escola, caminhar pelo bairro observando as vitrines ou cantarolando as placas das ruas no ritmo das músicas que tocavam no rádio."
+      },
+      {
+        "id": "sobre03",
+        "t": "p",
+        "text": "a fragmentos ordinários nasce do desejo de fazer da escrita um ofício."
+      },
+      {
+        "id": "sobre04",
+        "t": "p",
+        "text": "deu certo, mas no meio do caminho algumas coisas mudaram. como sempre. agora uso essa newsletter para falar sobre literatura, amor, começos e recomeços e, claro, toda sorte de ordinariedades."
+      },
+      {
+        "id": "sobre05",
+        "t": "h3",
+        "text": "as cartas são enviadas semanalmente.",
+        "rich": {
+          "text": [
+            {
+              "t": "as cartas são enviadas semanalmente.",
+              "st": {
+                "caps": "no"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "sobre06",
+        "t": "hr",
+        "text": ""
+      },
+      {
+        "id": "sobre07",
+        "t": "h2",
+        "text": "Quem escreve?",
+        "rich": {
+          "text": [
+            {
+              "t": "Quem escreve?",
+              "st": {
+                "caps": "no"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "sobre08",
+        "t": "p",
+        "text": "Stêphaníe [o nome ficou assim meio esquisito depois que me meti com numerologia] mas pode me chamar de Stê, sté, steph, ster.",
+        "rich": {
+          "text": [
+            {
+              "t": "Stêphaníe",
+              "st": {
+                "b": true
+              }
+            },
+            {
+              "t": " ",
+              "st": {}
+            },
+            {
+              "t": "[o nome ficou assim meio esquisito depois que me meti com numerologia",
+              "st": {
+                "i": true
+              }
+            },
+            {
+              "t": "] mas pode me chamar de ",
+              "st": {}
+            },
+            {
+              "t": "Stê, sté, steph, ster.",
+              "st": {
+                "i": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "sobre09",
+        "t": "p",
+        "text": "tenho 31 anos, sou formada em Direito, nesse momento vivo em Florianópolis e sou a titular exemplar de uma vida ordinária: penso neuroticamente, leio uns livros, escrevo, pratico exercícios, converso com senhoras na feira, cozinho boas comidas e me dedico a encontrar novas pessoas para amar."
+      },
+      {
+        "id": "sobre10",
+        "t": "p",
+        "text": "já fiz um bocado de coisas nessa vida e hoje trabalho com marketing o que significa, na prática, que ajudo pessoas a construírem suas marcas pessoais. também escrevo como fantasma 👻 para uma galera foda.",
+        "rich": {
+          "text": [
+            {
+              "t": "já fiz um bocado de coisas nessa vida e hoje trabalho com marketing o que significa, na prática, que ajudo pessoas a construírem suas marcas pessoais. também escrevo como ",
+              "st": {}
+            },
+            {
+              "t": "fantasma",
+              "st": {
+                "i": true
+              }
+            },
+            {
+              "t": " 👻 para uma galera foda.",
+              "st": {}
+            }
+          ]
+        }
+      },
+      {
+        "id": "sobre11",
+        "t": "p",
+        "text": "um abraço,"
+      },
+      {
+        "id": "sobre12",
+        "t": "p",
+        "text": "stê."
+      }
+    ],
     "images": [
       {
-        "src": "assets/demo/fachada.svg",
-        "caption": "Legenda da primeira imagem"
+        "src": "uploads/sobre-stephanie-1.webp",
+        "caption": ""
       },
       {
-        "src": "assets/demo/arcos.svg",
-        "caption": "Legenda da segunda imagem"
-      },
-      {
-        "src": "assets/demo/formas.svg",
-        "caption": "Legenda da terceira imagem"
+        "src": "uploads/sobre-stephanie-2.webp",
+        "caption": ""
       }
     ]
   },
