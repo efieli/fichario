@@ -23,7 +23,7 @@
       "display": "Young Serif",
       "body": "EB Garamond",
       "mono": "Barlow Condensed",
-      "text": "Barlow Condensed"
+      "text": "Crimson Pro"
     },
     "customFonts": [],
     "look": {
@@ -47,7 +47,7 @@
       "esp": {
         "d": {
           "fila": 10.2,
-          "lados": 99,
+          "lados": -18.3,
           "fichaD": -102.1,
           "folhaE": -10.2,
           "capa": -14.8,
@@ -943,6 +943,99 @@
               }
             ]
           }
+        },
+        {
+          "id": "n2s61jk",
+          "name": "Nova pasta",
+          "color": "#1f4bdc",
+          "photo": "",
+          "body": "Escreva aqui o texto principal desta pasta.",
+          "items": [],
+          "rich": {
+            "name": [
+              {
+                "t": "Nova pasta",
+                "st": {
+                  "size": 0.44,
+                  "caps": "low",
+                  "gap": -5
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "851m013",
+          "name": "Nova pasta",
+          "color": "#0f7b68",
+          "photo": "",
+          "body": "Escreva aqui o texto principal desta pasta.\n\n\n\nEscreva aqui o texto principal desta pasta.\n\n\n\n",
+          "items": [],
+          "rich": {
+            "name": [
+              {
+                "t": "Nova pasta",
+                "st": {
+                  "size": 0.44,
+                  "caps": "low",
+                  "gap": -5
+                }
+              }
+            ]
+          },
+          "semLado": {
+            "l": 41
+          },
+          "cols": {
+            "l": 12
+          },
+          "blocks": [
+            {
+              "id": "0lvdlj6",
+              "t": "p",
+              "text": "Escreva aqui o texto principal desta pasta."
+            },
+            {
+              "id": "btqlpjb",
+              "t": "p",
+              "text": ""
+            },
+            {
+              "id": "j6ee6g6",
+              "t": "p",
+              "text": "Escreva aqui o texto principal desta pasta."
+            },
+            {
+              "id": "mvoja2i",
+              "t": "p",
+              "text": ""
+            },
+            {
+              "id": "5w7t2ie",
+              "t": "p",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "id": "vfyq39m",
+          "name": "Nova pasta",
+          "color": "#5a1d73",
+          "photo": "",
+          "body": "Escreva aqui o texto principal desta pasta.",
+          "items": [],
+          "rich": {
+            "name": [
+              {
+                "t": "Nova pasta",
+                "st": {
+                  "size": 0.44,
+                  "caps": "low",
+                  "gap": -5
+                }
+              }
+            ]
+          }
         }
       ],
       "rich": {
@@ -951,6 +1044,16 @@
             "t": "Descrição da primeira divisão. Ela aparece quando o mouse passa sobre a faixa.\nEdite este texto clicando nele no modo de edição.",
             "st": {
               "size": 1.8
+            }
+          }
+        ],
+        "name": [
+          {
+            "t": "Projetos",
+            "st": {
+              "size": 1.6,
+              "i": true,
+              "b": true
             }
           }
         ]
@@ -1061,6 +1164,16 @@
             "t": "Descrição da segunda divisão, com uma única pasta.",
             "st": {
               "size": 1.8
+            }
+          }
+        ],
+        "name": [
+          {
+            "t": "Espaços",
+            "st": {
+              "size": 1.6,
+              "i": true,
+              "b": true
             }
           }
         ]
@@ -1505,6 +1618,16 @@
               "size": 1.8
             }
           }
+        ],
+        "name": [
+          {
+            "t": "Imagens",
+            "st": {
+              "size": 1.6,
+              "i": true,
+              "b": true
+            }
+          }
         ]
       }
     },
@@ -1752,7 +1875,9 @@
           {
             "t": "Processo e memória",
             "st": {
-              "size": 1.8
+              "size": 1.6,
+              "i": true,
+              "b": true
             }
           }
         ],
