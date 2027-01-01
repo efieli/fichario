@@ -47,11 +47,11 @@
       "esp": {
         "d": {
           "fila": 10.2,
-          "lados": 27.6,
+          "lados": 99,
           "fichaD": 22.1,
           "folhaE": -10.2,
-          "topo": -5.1,
-          "capa": -17
+          "capa": -14.8,
+          "topo": 40.8
         }
       }
     },
@@ -472,7 +472,8 @@
         ],
         "colecao.folha": null
       }
-    }
+    },
+    "galeria": {}
   },
   "about": {
     "title": "Um arquivo aberto, para mexer com as mãos.",
