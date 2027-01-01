@@ -58,31 +58,15 @@
     "dials": [
       {
         "id": "injakn0",
-        "icon": "agulha"
+        "icon": "sagitario"
       },
       {
         "id": "27mg8oz",
-        "icon": "roda"
+        "icon": "virgem"
       },
       {
         "id": "ov3sz7z",
-        "icon": "seta"
-      },
-      {
-        "id": "gm2xnnc",
-        "icon": "alvo"
-      },
-      {
-        "id": "ofwaao5",
-        "icon": "ponteiro"
-      },
-      {
-        "id": "bw8bdqt",
-        "icon": "bussola"
-      },
-      {
-        "id": "91sazaa",
-        "icon": "casa"
+        "icon": "peixes"
       }
     ],
     "dialsLook": {
